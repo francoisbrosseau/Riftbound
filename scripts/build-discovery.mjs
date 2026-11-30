@@ -41,6 +41,13 @@ export function newsletterRSS(records) {
     '" rel="self" type="application/rss+xml"/>' + item + '</channel></rss>\n';
 }
 
+export function addNewsletterSignup(source) {
+  if (source.includes('id="newsletter-signup"')) return source;
+  const marker = '<div class="front-grid">';
+  if (!source.includes(marker)) return source.replace('</main>', "<section id=\"newsletter-signup\" aria-label=\"Daily newsletter\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1.25rem;padding:1rem 0\"><p style=\"margin:0;color:#f7dec2\">Get the full Warhammer 40,000 chapter in your inbox each morning.</p><a class=\"button\" href=\"https://97db2191.sibforms.com/serve/MUIFALE9Q31fMXuJKeE5-ZyquZNwgSScbyXuUAnPQs--ZnVk3RByqATYnj7ESi7Xl9d8_JS4OT7O9OaNtK7KOJLMr-Olvk_yX2oBEjJlYnsxyhgkAcGECyOiJpubTMaLZHCLY2jkWwjjMpqWR1TZjqjoc9RcPjEuA_81XE-idyzGhA_llZsOLi1JnZ9oO6ATkPmWZX991MHSBnWP7w==\">Sign up for the newsletter ↗</a></section>" + '</main>');
+  return source.replace(marker, "<section id=\"newsletter-signup\" aria-label=\"Daily newsletter\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1.25rem;padding:1rem 0\"><p style=\"margin:0;color:#f7dec2\">Get the full Warhammer 40,000 chapter in your inbox each morning.</p><a class=\"button\" href=\"https://97db2191.sibforms.com/serve/MUIFALE9Q31fMXuJKeE5-ZyquZNwgSScbyXuUAnPQs--ZnVk3RByqATYnj7ESi7Xl9d8_JS4OT7O9OaNtK7KOJLMr-Olvk_yX2oBEjJlYnsxyhgkAcGECyOiJpubTMaLZHCLY2jkWwjjMpqWR1TZjqjoc9RcPjEuA_81XE-idyzGhA_llZsOLi1JnZ9oO6ATkPmWZX991MHSBnWP7w==\">Sign up for the newsletter ↗</a></section>" + marker);
+}
+
 export function buildDiscovery() {
   const records = fs.readdirSync('content/articles').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync(path.join('content/articles',f),'utf8')));
   const {sitemap,rss,pages} = discovery(records);
@@ -48,7 +55,8 @@ export function buildDiscovery() {
   fs.writeFileSync('newsletter.xml',newsletterRSS(records));
   for (const p of pages) {
     const file=p.file||'index.html';
-    const source=fs.readFileSync(file,'utf8');
+    const raw=fs.readFileSync(file,'utf8');
+    const source=file==='index.html'?addNewsletterSignup(raw):raw;
     const metadata=`<link rel="canonical" href="${xml(base+p.file)}"><link rel="alternate" type="application/rss+xml" title="RIFTBOUND MAG" href="${base}rss.xml">`;
     // The main renderer runs first; replacing these tags also makes this step idempotent.
     const clean=source.replace(/<link\b[^>]*rel="(?:canonical|alternate)"[^>]*>/g,'');
