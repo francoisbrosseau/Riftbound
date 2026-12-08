@@ -42,6 +42,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Ensure WebP encoder is available
+        run: |
+          if ! command -v convert >/dev/null || ! convert -list format | grep -E '\bWEBP\*?[[:space:]]+WEBP[[:space:]]+rw' >/dev/null; then
+            if ! (sudo apt-get -qq update && sudo apt-get -qq install -y imagemagick); then
+              echo "::warning::WebP encoder setup failed. The build will retain original covers."
+            fi
+          fi
       - name: Verify dated articles and build site
         run: |
           npm run check

@@ -32,6 +32,14 @@ for (const page of pages) {
   const target=path.resolve(path.dirname(page),decodeURIComponent(value.split(/[?#]/)[0]));
   if(!fs.existsSync(target)) fail('Broken '+attribute+' in '+page+': '+value);
  }
+ for (const [,srcset] of html.matchAll(/<source type="image\/webp" srcset="([^"]+)"/g)) {
+  for (const candidate of srcset.split(',')) {
+   const [image,width] = candidate.trim().split(/\s+/);
+   if (!/^(?:\.\.\/)?assets\/cover-webp\/v\d+-q\d+-[a-f0-9]{24}-\d+\.webp$/.test(image) || !/^\d+w$/.test(width ?? '')) fail('Invalid WebP candidate in '+page+': '+candidate);
+   const target=path.resolve(path.dirname(page),image);
+   if (!fs.existsSync(target)) fail('Missing WebP in '+page+': '+image);
+  }
+ }
  if (!html.includes('assets/riftbound-footer-logo.webp')) fail('Original logo missing: '+page);
 }
 for (const editionFile of editions) {

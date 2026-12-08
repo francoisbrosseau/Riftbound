@@ -80,6 +80,9 @@ jobs:
           path: .riftbound-runs
           key: riftbound-${{ steps.date.outputs.value }}-${{ hashFiles('scripts/publish.mjs') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Build and validate
+        env:
+          # Generated review/deploy images are not committed; Pages builds them.
+          RIFTBOUND_SKIP_WEBP: '1'
         run: |
           npm run build
           npm test
