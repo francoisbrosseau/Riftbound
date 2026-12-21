@@ -1,0 +1,104 @@
+name: RIFTBOUND isolated Luna smoke
+on:
+  push:
+    branches: ['test/riftbound-luna-20261221']
+    paths: ['.github/workflows/private-luna-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.ref == 'refs/heads/test/riftbound-luna-20261221' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run one bounded private test and seal the report
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -eu
+          umask 077
+          cd "$GITHUB_WORKSPACE"
+          d="$(mktemp -d)"
+          cat > "$d/check.mjs" <<'RIFTBOUND_TEST_SCRIPT'
+          import fs from 'node:fs';
+          import vm from 'node:vm';
+          import assert from 'node:assert/strict';
+          const src="const articleSchema={type:'object',additionalProperties:false,required:['title','dek','body','sources','visualBrief'],properties:{title:{type:'string'},dek:{type:'string'},body:{type:'array',items:{type:'string'}},sources:{type:'array',items:{type:'object',additionalProperties:false,required:['title','url'],properties:{title:{type:'string'},url:{type:'string'}}}},visualBrief:{type:'string'}}};\nasync function responseRequest(payload,label){\n for(let attempt=0;attempt<3;attempt++){\n  const r=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(180000)});\n  const j=await r.json();\n  if(!r.ok){\n   if(attempt<2&&[429,500,502,503,504].includes(r.status)&&j.error?.code!=='insufficient_quota'){await wait(5000*(attempt+1));continue;}\n   fail(label+': '+(r.status===401?'HTTP 401: replace invalid OPENAI_API_KEY repository Actions secret':(j.error?.code||r.status)));\n  }\n  if(j.status!=='completed')fail(label+' response incomplete: '+j.status);\n  return j;\n }\n}\nasync function call(prompt,label){\n // Tool-required research may return only a search call. Drafting is a separate,\n // schema-constrained response that retains the actual research context.\n const research=await responseRequest({model,input:'Research the following editorial assignment using web search. Retrieve at least two reliable exact pages, including primary publisher documentation where possible. Do not draft the article yet. Assignment: '+prompt,tools:[{type:'web_search_preview'}],tool_choice:'required',include:['web_search_call.action.sources'],max_output_tokens:4000},label+' research');\n const observed=[...(research.output||[]).flatMap(x=>x.action?.sources||[]),...(research.output||[]).flatMap(x=>x.content||[]).flatMap(x=>x.annotations||[]).filter(x=>x.type==='url_citation')];\n const normalize=s=>{const u=new URL(s);u.hash='';return u.href.replace(/\\/$/,'')};\n const urls=[...new Set(observed.map(x=>x.url).filter(x=>x?.startsWith('https:')))];\n if(!research.id||urls.length<2)fail(label+' research did not return two verifiable sources');\n const allowed=new Set(urls.map(normalize));\n const lore=label.startsWith('Chapter ');let feedback='';let draftContext=research.id;\n for(let attempt=0;attempt<3;attempt++){\n  const reply=await responseRequest({model,previous_response_id:draftContext,input:prompt+'\\nUse the research context above. The sources array may contain ONLY exact URLs from this verified registry: '+JSON.stringify(urls)+'. At least two sources. Return the requested JSON article, not research notes. '+feedback,text:{format:{type:'json_schema',name:'riftbound_article',strict:true,schema:articleSchema}},max_output_tokens:11000},label+' draft');\n  const raw=(reply.output||[]).flatMap(x=>x.content||[]).filter(x=>x.type==='output_text').map(x=>x.text).join('');\n  let a;try{a=JSON.parse(raw)}catch{feedback='Previous draft did not contain valid article JSON. Return the complete schema.';continue;}\n  const issues=[];\n  if(all.concat(outputs).some(x=>x.title.toLowerCase()===String(a.title).toLowerCase()))issues.push('Duplicate prior headline. Choose a DIFFERENT editorial subject and angle, not a paraphrase of an archived story. Archived/current headlines: '+all.concat(outputs).map(x=>x.title).join(' | '));\n  if(!Array.isArray(a.body)||!Array.isArray(a.sources)){feedback='Return complete body and sources arrays.';continue;}\n  const words=wc(a.body.join(' '));\n  if(words<(lore?2000:1000)||words>(lore?3500:2000))issues.push('Body length was '+words+' words; target '+(lore?'2300–2800':'1200–1600')+' words.');\n  if(a.body.filter(x=>x.startsWith('## ')).length<5)issues.push('At least five section headings are required.');\n  if(a.sources.length<2)issues.push('At least two verified sources required.');\n  for(const source of a.sources){try{if(!allowed.has(normalize(source.url)))issues.push('Unretrieved URL: '+source.url)}catch{issues.push('Invalid source URL')}}\n  if(!issues.length)return a;\n  draftContext=reply.id||research.id;\n  feedback='Revise the previous complete article, preserving verified claims and source URLs. EXPAND rather than summarize: add concrete explanatory paragraphs and examples to the existing sections. Return the entire replacement JSON. Correct these validation failures: '+issues.join(' ');\n  console.log(label+' candidate rejected; '+feedback);\n }\n fail(label+' failed bounded editorial validation: '+feedback);\n}\n";
+          const one='https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/';
+          const two='https://www.xbox.com/en-US/games/xbox-play-anywhere';
+          const title='A PC player’s guide to shader delivery and portable saves';
+          const prompt='Write a private 1200–1600 word PC gaming magazine feature, at least five developed sections, showing the difference between Advanced Shader Delivery and Xbox Play Anywhere save sync. Use reliable first-party documentation and exact searched URLs, starting with '+one+' and '+two+'. Explain limitations and what a player checks. No invented benchmarks. Proposed title: '+title+'.';
+          const live=process.argv.length===3&&process.argv[2]==='--approved-live-once';
+          assert(live||process.argv.length===2,'Unrecognized options');
+          if(live)assert(process.env.OPENAI_API_KEY,'Provide a scoped key through the approved environment, never through chat');
+          const story={title,dek:'Mock article',body:Array.from({length:5},(_,i)=>['## Section '+i,Array(245).fill('word').join(' ')]).flat(),sources:[{title:'Microsoft',url:one},{title:'Xbox',url:two}],visualBrief:'Not used or generated in this test'};
+          const mock=(urls,drafts)=>[{id:'r0',status:'completed',output:[{action:{sources:urls.map(url=>({url}))}}]},...drafts.map((s,i)=>({id:'d'+i,status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(s)}]}]}))];
+          async function run(fixture,{network=false,old=[]}={}){
+           const calls=[];
+           const context={key:network?process.env.OPENAI_API_KEY:'offline',model:'gpt-6-luna',URL,AbortSignal,wc:s=>s.split(/\s+/).filter(Boolean).length,all:old,outputs:[],wait:async()=>{},fail:x=>{throw Error(x)},console:{log(){}},fetch:async(url,opts)=>{
+             assert.equal(url,'https://api.openai.com/v1/responses');calls.push(JSON.parse(opts.body));
+             if(!network){assert(fixture.length,'No fixture remaining');const data=fixture.shift();return{ok:true,json:async()=>data};}
+             if(calls.length>2)throw Error('Two-request cap reached; no retry was sent.');
+             const timer=performance.now();const res=await fetch(url,opts);const data=await res.json();
+             const s=(data.output||[]).flatMap(x=>x.action?.sources||[]).map(x=>x.url).filter(Boolean);
+             console.log(JSON.stringify({stage:calls.length===1?'research':'draft',http:res.status,model:data.model,status:data.status,reason:data.incomplete_details?.reason,elapsed_ms:Math.round(performance.now()-timer),usage:data.usage,retrieved_source_count:new Set(s).size,error_code:data.error?.code}));
+             return{ok:res.ok,status:res.status,json:async()=>data};
+           }};
+           const call=vm.runInNewContext(src+'\ncall',context);return {result:await call(prompt,'PC & TECH preview'),calls};
+          }
+          if(live){
+           const {result,calls}=await run([],{network:true,old:fs.readdirSync('content/articles').filter(p=>p.endsWith('.json')).map(p=>JSON.parse(fs.readFileSync('content/articles/'+p,'utf8')))});assert.equal(calls.length,2);
+           assert(new Set(result.sources.map(s=>{const x=new URL(s.url);x.hash='';return x.href.replace(/\/$/,'');})).size>=2,'The draft must cite two different URLs');
+           // Print one private draft to stdout only; no tracked writes, publication, images or notifications.
+           console.log(JSON.stringify({article:result},null,2));
+          } else {
+           const {calls}=await run(mock([one,two],[story]));
+           assert.equal(calls[0].tool_choice,'required');assert.equal(calls[0].tools[0].type,'web_search_preview');assert.equal(calls[0].include[0],'web_search_call.action.sources');assert.equal(calls[0].max_output_tokens,4000);assert.equal(calls[1].previous_response_id,'r0');assert.equal(calls[1].text.format.strict,true);assert.equal(calls[1].max_output_tokens,11000);
+           await assert.rejects(()=>run(mock([one],[story])),/two verifiable sources/);
+           for(const [regex,a,old] of [
+            [/Unretrieved URL/,{...story,sources:[story.sources[0],{title:'Unseen',url:'https://example.org/no'}]},[]],
+            [/Body length/,{...story,body:['## Short','Small']},[]],
+            [/five section headings/,{...story,body:[Array(1225).fill('word').join(' ')]},[]],
+            [/Duplicate prior headline/,story,[{title}]],
+           ]) await assert.rejects(()=>run(mock([one,two],[a,a,a]),{old}),regex);
+           console.log('6 offline cases passed; no network was used.');
+          }
+          RIFTBOUND_TEST_SCRIPT
+          cat > "$d/recipient.pem" <<'RIFTBOUND_PUBLIC_CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIDIzCCAgugAwIBAgIUH7r1N3SQHyS9g6egfbE2FCDtCeQwDQYJKoZIhvcNAQEL
+          BQAwITEfMB0GA1UEAwwWUklGVEJPVU5EIFByaXZhdGUgVGVzdDAeFw0yNjEyMjEx
+          NjE0NDhaFw0yNjEyMjMxNjE0NDhaMCExHzAdBgNVBAMMFlJJRlRCT1VORCBQcml2
+          YXRlIFRlc3QwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC1Ak9WvjIm
+          QDqTmk2ElZ2gAs1ObLvDyS7/f5vLDrHNNDe/VOD6wOS57HcUpb+HuBfQOGzH+ARM
+          ZhxKaA6eZ9AW1M61tAo2+eEXHCkpl4mtbOMr2KydFmKICnWFTBu4jxUx3plqi0HY
+          0h857rsJbHb/gqLCJTU8Yk1jIfGlurJ3giSq62M3aPuNc1CFoEbCtNXyjqi8nAdO
+          U4nQp1BWPIybmcUL8sTtNXAMn/KVpG8ED/aOWu4ER3laEX0yFsWGoKhv0hmzOVGW
+          v7HvtPYr4E55ZwoPqdNR6eoQTBh2zfyiVlvWmFTs0JgPuuVQdWq6pQGarqELFNLA
+          1m5mXGuhnspVAgMBAAGjUzBRMB0GA1UdDgQWBBScaHvzq3nQy4Jk0Uq9h9tabkvG
+          hjAfBgNVHSMEGDAWgBScaHvzq3nQy4Jk0Uq9h9tabkvGhjAPBgNVHRMBAf8EBTAD
+          AQH/MA0GCSqGSIb3DQEBCwUAA4IBAQCovEUv4Jb3q1uHNKXUdX+djZWvIo4KpHtd
+          71ojQ2y3JHvYw0RriZmWFT6pZXqo9JGJ+AmEIa77oi28B24RZkIYg9cry6FhZ9jW
+          xzDADQmJq/glXSzn4oH5lh2S4nGKh1ki94buKhJMUInjNqYdSLDjWG0SRYK1SM5K
+          KopmAuNlRT4j3n3+Clr7j5rSkWjW1z3bxIv8b9/f5aNZdzsA0F1dXlMMPXxU7RKS
+          xACxvQa9uAxkLBJFiJhnviuGTD2ph2efcxO32Q4q651THAP/G8m4hctNseoILhou
+          stayoI0HewV+4cMT8x0ihys15muTNtygirNoutDzrMtXUm4REBZt
+          -----END CERTIFICATE-----
+          RIFTBOUND_PUBLIC_CERT
+          env -u OPENAI_API_KEY node "$d/check.mjs"
+          set +e
+          node "$d/check.mjs" --approved-live-once > "$d/report" 2>&1
+          rc=$?
+          set -e
+          openssl cms -encrypt -binary -aes256 -in "$d/report" -out "$d/report.enc" -outform DER "$d/recipient.pem"
+          printf 'SEALED_REPORT_BEGIN\n'
+          base64 -w 200 "$d/report.enc"
+          printf 'SEALED_REPORT_END\n'
+          rm -rf "$d"
+          exit "$rc"
