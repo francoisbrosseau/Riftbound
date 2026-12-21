@@ -72,6 +72,7 @@ jobs:
         if: steps.window.outputs.generate == 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          RIFTBOUND_TEXT_MODEL: gpt-6-luna
         run: node scripts/publish.mjs
       - name: Save validated progress even when a later article fails
         if: always() && steps.window.outputs.generate == 'true'
