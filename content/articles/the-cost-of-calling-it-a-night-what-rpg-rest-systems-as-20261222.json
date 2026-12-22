@@ -1,0 +1,59 @@
+{
+  "id": "the-cost-of-calling-it-a-night-what-rpg-rest-systems-as-20261222",
+  "category": "RPG",
+  "title": "The Cost of Calling It a Night: What RPG Rest Systems Ask Players to Trade",
+  "dek": "A rest can restore spells, protect a hard-won run, or invite a party conversation. The design question is not just when players should sleep, but what the pause should cost—and what it should give back.",
+  "body": [
+    "RPG | December 22, 2026",
+    "Rest looks like a pause, but it often decides what kind of journey a game asks its player to make. Is sleep a free reset between fights? A ration-consuming expedition choice? The only way to preserve progress? Or a campfire where companions become more than their combat roles?",
+    "The practical design question is simple: when an RPG lets its party rest, what should it ask players to trade—supplies, safety, progress, or opportunity? Games that make different answers can produce very different rhythms, even when both use the familiar image of adventurers settling down for the night. The best answer is not necessarily the harshest one. It is the one whose cost players can understand, whose benefits match the fantasy, and whose pressure creates decisions rather than busywork.",
+    "## A pause is part of the rules",
+    "In a role-playing game, a rest can bundle several systems into one action. It may refill abilities, clear injuries, advance the clock, trigger a conversation, or save progress. When those consequences are invisible or poorly signposted, a player may treat the choice as routine—or avoid it for reasons the game never intended.",
+    "Larian Studios’ official FAQ for Baldur’s Gate 3 describes camp as a place where the party recovers health and spells, talks with companions, and meets followers who may provide services or have narrative roles. That is a compact example of why camp is more than a healing menu: one pause can connect character maintenance with the party’s social life. The FAQ does not prescribe a universal formula for rest systems. Rather, it illustrates the design opportunity: recovery time can also be authored time.",
+    "The trouble begins when those functions compete without communicating. If sleeping is necessary to regain power but also risks a consequence, players need some way to judge the stakes. If camp is where important character scenes happen, players should not have to guess whether using it is mechanically wasteful. Rest is an interface between systems. Its design must make that interface legible.",
+    "## The supply bargain",
+    "One option is to make a full rest consume resources. In a Larian community update discussing an earlier redesign of Baldur’s Gate 3’s camping, the studio said it had heard that resting was too lenient. It introduced camp supplies to encourage more strategic timing and retained a partial rest without supplies, with reduced recovery. The update also describes localized mini-camps rather than always sending the party back to a distant headquarters.",
+    "That is useful not as a claim about every current detail of the game, but as a clear statement of design intent: put a cost on a complete reset, while retaining a weaker fallback. A resource price can turn the question from “Can I recover?” into “Is full recovery worth spending what I have?” Its success depends on context. Supplies must be available often enough that players can plan, scarce enough to matter, and clearly connected to the benefit they purchase.",
+    "The developer post for SKALD: Against the Black Priory offers a different variation. Its creator describes food-dependent recovery, injuries that make further adventuring harder, and camp activities including foraging, fletching, training, or entertaining party members. The post also says the game includes difficulty settings that can disable the food requirement. In this arrangement, rest is not just a bill to pay: it can be a short planning phase in which party skills help prepare for what comes next.",
+    "That distinction matters. A resource cost is most interesting when it creates a choice with texture—spend provisions now, or preserve them for the next stretch—not when it simply taxes every trip to a menu. Optional settings can also acknowledge that some players want the logistics and others would rather focus on different parts of the RPG. The design lesson is not that every game needs hunger. It is that a cost should add a decision the rest of the game can support.",
+    "## The safety bargain",
+    "A more radical approach makes rest the price of saving. Bethesda’s official Fallout 4 Survival Mode explainer says manual saves, quicksaves, and almost all autosaves are disabled in that mode; to save, players must find a bed and sleep for at least an hour. Bethesda explicitly links the restriction to scouting, deciding whether to take a fight, and searching for beds. In other words, the save rule is intended to change how players assess and move through the world.",
+    "This is a trade of safety for tension. The bed marks a point where the player can secure progress, but reaching it may require navigating danger. Bethesda also describes sleep as one part of managing survival needs and notes that sleeping affects Adrenaline. That means rest can intersect with both the preservation of progress and the state of the character, rather than serving as a neutral checkpoint.",
+    "The approach also exposes a sharp design risk. When rest is the only ordinary save method, lost progress can become the dominant consequence of a mistake. That may reinforce a survival fantasy for players who opt into it, but it can also make a technical interruption or an unexpectedly difficult stretch feel more costly than the fiction alone would suggest. This is an editorial design concern, not a claim that every player responds the same way.",
+    "A useful principle follows: high-stakes saving should be deliberate, but the player must understand what is at stake and have a fair chance to prepare. Bethesda’s explanation makes the intended relationship explicit—beds encourage scouting and caution. Designers can judge that trade by asking whether the journey to safety creates meaningful choices, or merely stretches the time between opportunities to protect progress.",
+    "## The social bargain",
+    "Camp also has a resource that is easy to overlook: attention. If a rest opens space for character conversation, players are asked to stop exploring and engage with the party. That pause can give a long campaign a recurring human scale. The official Baldur’s Gate 3 FAQ’s description of camp as a place for recovery, companion dialogue, and camp followers puts those uses side by side.",
+    "This creates a different kind of value from supplies or safety. A conversation can make the player feel that the party has a life between encounters; in turn, the routine of stopping can become part of the story’s cadence. But if narrative scenes are attached to rest, the game should avoid making players feel punished for conserving resources or unsure whether they have missed something. The system can help by making rest’s functions clear and giving players room to return to camp without implying that every pause is a failure of efficiency.",
+    "The same logic applies to camp activities. SKALD’s developer describes characters putting skills to work during the pause, so recovery time can reflect who is in the party. That is a concrete way to make resting feel like part of role-playing rather than a universal button press: different characters can contribute differently to the preparation. It need not be elaborate. Even a small choice is meaningful when it expresses the party’s particular capabilities.",
+    "## Costs need counterweights",
+    "A rest system becomes frustrating when it charges players in a currency the game has not taught them to value, or withholds a benefit they reasonably expect. If supplies are scarce, the game should show what a full rest restores and what a partial one does not. If a bed is a save point, its importance should be readable in the world and the route to it should be part of the intended challenge. If a camp is a story space, players should not need outside knowledge to learn that it matters.",
+    "Counterweights need not erase friction. A partial recovery option, an adjustable difficulty setting, or a clear distinction between a short pause and a full rest can preserve the decision while reducing the chance that players get stuck. Larian’s historical update gives one example in its description of a resource-free partial rest; the SKALD developer post gives another through its option to turn off food requirements. Those are different implementations, but both show that a system can have a default texture without forcing every player into one exact level of logistics.",
+    "The key is to make the bargain visible before it becomes a trap. Tell players what they spend, what they regain, and what else may happen. The more functions rest carries, the more important that clarity becomes. A mysterious cost can create atmosphere; an unexplained cost more often creates confusion.",
+    "## A practical test for the next rest",
+    "Designers can evaluate a rest system with four questions. First, what does the player knowingly give up—supplies, time, a safer route, or the chance to keep pressing forward? Second, what do they reliably get in return? Third, does the pause reinforce the game’s intended fantasy, whether that is a well-provisioned expedition, a vulnerable trek, or a close-knit party? Finally, is there a fallback when the player cannot or does not want to pay the full price?",
+    "These questions also help separate meaningful friction from sheer inconvenience. The answer need not be that every RPG should make players eat, sleep, save at beds, or talk at camp. A game built around brisk tactical encounters may benefit from nearly frictionless recovery. A campaign about planning and vulnerability may gain from requiring provisions or making safe beds consequential. Those are design judgments, not universal rules.",
+    "Rest matters because it sits where systems meet: character resources, progress, travel, and relationships. A good rest does more than refill a meter. It makes the player understand why stopping now is worth it—or why pushing onward is worth the risk. That small decision can give an RPG’s journey a pulse, one pause at a time."
+  ],
+  "date": "2026-12-22",
+  "image": "assets/covers/the-cost-of-calling-it-a-night-what-rpg-rest-systems-as-20261222.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Baldur’s Gate 3: Story and Lore Information",
+      "url": "https://larian.com/support/faqs/story-and-lore-information_56"
+    },
+    {
+      "title": "Community Update #13 – Breadth & Depth",
+      "url": "https://forums.larian.com/ubbthreads.php?Number=779588&ubb=showflat"
+    },
+    {
+      "title": "Fallout 4’s All New Survival Mode",
+      "url": "https://bethesda.net/en-US/news/fallout-4%27s-all-new-survival-mode"
+    },
+    {
+      "title": "SKALD: Against the Black Priory – Developer feature post",
+      "url": "https://store.steampowered.com/news/posts/?enddate=1708442632&feed=steam_community_announcements"
+    }
+  ],
+  "generatedAt": "2026-12-22T08:18:49.300Z"
+}

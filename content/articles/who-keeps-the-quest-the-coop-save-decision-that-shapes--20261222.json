@@ -1,0 +1,60 @@
+{
+  "id": "who-keeps-the-quest-the-coop-save-decision-that-shapes--20261222",
+  "category": "CONSOLE & CO-OP",
+  "title": "Who Keeps the Quest? The Co-Op Save Decision That Shapes What Happens After Game Night",
+  "dek": "A shared session can leave one player’s world changed and another’s untouched. The save system decides what carries over, who chooses, and whether the group can easily pick up together again.",
+  "body": [
+    "December 22, 2026 | CONSOLE & CO-OP",
+    "## The session ends. Whose progress remains?",
+    "A co-op night can produce a small but consequential surprise: the team has finished missions, gathered resources, or altered a map, but only one player returns to a changed world. The others may keep some rewards, none of the story, or the option to copy part of what happened. Players often describe all of these outcomes as “progression,” although they are different bargains between the game and its group.",
+    "That distinction matters most after the invite expires. A host’s save may be the only persistent version of a shared world. A guest might carry home their character’s upgrades while leaving the host’s map intact. Or everyone may advance a personal campaign save through the same session. The practical question for players is not simply, “Does co-op save?” It is: what exactly gets saved, for whom, and with what permission?",
+    "That is also a useful question for designers. A save system can quietly assign ownership to the host, treat the group as a temporary party, or let each player carry a piece of the session forward. These choices affect whether a friend can play without the host later, whether a guest’s solo campaign remains in sequence, and whether joining someone else risks replacing a more advanced save. None is automatically right for every game. Trouble begins when the game leaves the difference unclear.",
+    "## “Progress” is not one thing",
+    "A 2024 research framework for cooperative games separates progression into several forms, including individual advancement, progress belonging to a party, and changes to a persistent shared world. It is a helpful vocabulary for a familiar muddle. A level unlocked for one player is not the same thing as a mission completed in the host’s campaign; neither necessarily means that a guest can recreate the group’s world on their own console.",
+    "A game can also combine these layers. The host might own the map state, while every participant earns personal equipment or currency. The distinction is easy to miss when a game’s menus use one general term for several kinds of reward. For a group planning a longer campaign, the details matter: does the absent player miss story advancement, only world changes, or both?",
+    "Thinking in layers gives players a practical pre-session checklist. Ask whose save starts the session, whether guest progress persists, and whether the game offers a separate co-op slot. At the end, look for a prompt that copies or overwrites anything before accepting it. That is not a substitute for clear game documentation, but it is safer than assuming that “we played together” means “we all saved the same thing.”",
+    "## One campaign, several personal saves",
+    "Halo Infinite offers a comparatively direct answer for campaign play. In a Halo Waypoint developer interview, the team described a system in which players select their own campaign saves before joining. The game builds a shared session from the missions all members have completed: missions not completed by everyone remain incomplete for the group. The stated aim is to avoid pushing a less advanced player past story content they have not reached.",
+    "The game’s support documentation confirms the key practical point: co-op progress is applied to each player’s individual save. Collectibles that someone in the group still lacks can appear in the session, and collecting them can unlock them for the players who had not found them. The design treats the session as a way for players to work on their own campaigns together, rather than as a host’s campaign with guests along for the ride.",
+    "That approach has a clear benefit: a guest can continue their own campaign after the session without relying on the host to be online. Its constraint is just as instructive. The group’s starting point is shaped around shared completion, not simply the most advanced player’s save. That can preserve a newcomer’s story order, but it also means the party may replay material that some members have already finished. The system is making a trade: protect each player’s progression, even if that means the group does not always start at its furthest point.",
+    "It is not a universal rule for co-op campaigns. It is one documented solution to the ownership problem, and the official pages are useful because they explain both the setup and the consequences. Players can check their selected saves and know that the session is meant to feed back into those individual campaigns.",
+    "## A guest chooses whether to bring the map home",
+    "RoadCraft documents a different handoff. Its official FAQ says that the host and joining players choose save files for the session. Joining players bring vehicles into the host’s world, and, when the session ends, they can keep their original save or copy the host’s map progression into it.",
+    "The important feature is not that every detail becomes shared automatically; the FAQ describes a choice about copying map progression. That makes the end of the session a moment of consent. A guest who wants to retain their existing world can decline the copy, while someone who wants to continue the host’s map can opt in. The player is not left to infer whether the host’s altered map has silently become their own.",
+    "A choice is only helpful if its consequences are legible. Players need to know whether the copy affects one map or a broader campaign, whether it replaces an existing state, and whether other rewards are handled separately. The FAQ establishes the keep-or-copy distinction, but it should not be stretched into claims about every reward, resource, or save behavior. The larger design lesson is that a clear prompt can make the guest’s agency visible; a vague prompt can turn the same feature into a hazard.",
+    "## Account-wide progress is another layer",
+    "Borderlands 4 provides a useful contrast because its Shared Character Progression concerns progress across a player’s own characters, not simply a guest inheriting a host’s world. The official support page says that eligible map progress can be combined across characters, and that new saves can be set to use or not use the feature. It also states that a joining co-op player without save data does not receive the host’s progress.",
+    "Those details draw a boundary that is easy to blur. A player may have map discoveries shared between their own characters without receiving another player’s discoveries during co-op. “Shared” describes who shares with whom; “progression” describes what carries forward. The terms need both parts to be useful. Account-wide convenience does not automatically answer the guest-save question.",
+    "The same documentation also makes the decision durable for a particular new save: once the player chooses whether Shared Progression is active, the setting cannot be changed for that save. That is a reminder that save design is not only about the session’s final screen. Character creation, profile-level data, and later recovery all shape how reversible a choice feels. The support page warns that corruption of key profile data can cause loss of shared progression and says support cannot restore progress lost that way. That is a concrete reason for games to explain which data is local, account-linked, or shared.",
+    "## A better test for co-op saves",
+    "A fair save system need not synchronize every player’s world. It should, however, tell the group what the rules are before a long session becomes an investment. Four questions make a useful test: Does each person know which save they selected? Is it clear whether story, map state, and personal rewards are treated separately? Does the game explain what happens when a guest leaves? And can a player decline a transfer without losing the save they brought in?",
+    "The ideal answer will depend on the game. A tightly authored campaign may sensibly protect the least advanced player from skipped story beats. A construction or simulation game may make the host’s altered world the point of the visit, then offer guests a deliberate copy. A character-driven progression game may keep unlocks attached to each person while leaving the host’s world behind. These are design choices, not a ranking of games or a promise that one model fits every group.",
+    "For players, the practical habit is simple: read the game’s co-op save explanation before committing to a shared campaign, and treat end-of-session copy prompts as consequential. For developers, the stronger standard is to make the consequences visible at the moment of choice, distinguish world progress from player progress, and preserve an untouched save when possible. Co-op is shared play, but the file on which it lands still belongs to someone. The best handoff respects both facts."
+  ],
+  "date": "2026-12-22",
+  "image": "assets/covers/who-keeps-the-quest-the-coop-save-decision-that-shapes--20261222.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Halo Infinite – Campaign Network Co-Op Preview",
+      "url": "https://www.halowaypoint.com/news/halo-infinite-campaign-network-co-op-preview"
+    },
+    {
+      "title": "Halo Infinite Winter Update – November 8, 2022",
+      "url": "https://support.halowaypoint.com/hc/en-us/articles/10581554050324-Halo-Infinite-Winter-Update-November-8-2022"
+    },
+    {
+      "title": "RoadCraft FAQ",
+      "url": "https://community.focus-entmt.com/focus-entertainment/roadcraft/blogs/205-roadcraft-faq"
+    },
+    {
+      "title": "Borderlands 4: Shared Character Progression",
+      "url": "https://support.borderlands.com/hc/en-us/articles/50047039676307-Borderlands-4-Shared-Character-Progression"
+    },
+    {
+      "title": "A Living Framework for Understanding Cooperative Games",
+      "url": "https://techandpeople.github.io/downloads/2024_chi_lfcg.pdf#page=6"
+    }
+  ],
+  "generatedAt": "2026-12-22T08:19:57.254Z"
+}

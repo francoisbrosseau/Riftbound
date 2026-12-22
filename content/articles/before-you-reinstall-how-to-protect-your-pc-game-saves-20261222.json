@@ -1,0 +1,57 @@
+{
+  "id": "before-you-reinstall-how-to-protect-your-pc-game-saves-20261222",
+  "category": "PC & TECH",
+  "title": "Before You Reinstall: How to Protect Your PC Game Saves",
+  "dek": "PC & TECH | December 22, 2026. Cloud saves make progress portable, but they are not a substitute for a separate backup. Here’s how to check sync status, preserve a copy, and approach a conflict without guessing.",
+  "body": [
+    "A reinstall can be routine: remove a game, clear space, move to a new drive, or set up a replacement PC. The unsettling question comes later, when the game opens at an old checkpoint—or presents two versions of a save and asks which one should survive. Cloud sync helps carry progress between devices, but it does not guarantee that every game saves to the cloud, that the latest session uploaded, or that an old version can be restored.",
+    "The safer approach is to treat a cloud save as a way to synchronize progress, not as your only backup. Before changing an installation, confirm what the game supports, let its current save sync, and make an independent copy if the save matters to you. That small pause is useful precisely because PC games do not all store or synchronize data in the same way.",
+    "## Cloud sync is not the same as a backup",
+    "A sync service tries to keep copies in agreement. That is different from keeping a separate, dated archive that can be restored after a mistake. If two devices have been played on without syncing between them, each may hold a different version. When the service detects those versions differ, a conflict may require a decision about which copy to use.",
+    "Steam’s support documentation describes this situation directly: a conflict can appear when local files and cloud files differ because they were modified in separate places without synchronizing. The service cannot infer which version represents the progress a player wants. Steam advises weighing the timestamps against the player’s actual sessions, and notes that playing offline can contribute to a conflict. It also warns that many games do not use Steam Cloud and that lost saves may not be recoverable by Steam Support.",
+    "Microsoft’s Game Development Kit documentation describes a similar pattern for games using its Game Saves system: if both the local and cloud versions have changed, the system can prompt the user to resolve a conflict. Progress created during a session stays in local storage until a cloud sync occurs. This is documentation for games built around that system—not proof that every PC game follows the same rules—but it reinforces the key point: a cloud copy may lag behind the machine where the latest progress was made.",
+    "## Check the game, not just the launcher",
+    "Before assuming a save is protected, check the individual game’s store listing, support page, or in-game information for cloud-save support. A launcher’s existence does not mean every title in its library uses its cloud feature. Steam’s support page explicitly cautions that many games do not use Steam Cloud. Some may sync settings or other user data but not the progress you care about; the game’s own documentation is the best place to verify what is covered.",
+    "Even when cloud saves are supported, the implementation matters. Valve’s Steamworks documentation says developers specify which files are stored through Steam Cloud’s Auto-Cloud configuration or write them using the Cloud API. In other words, the service syncs the files configured for that game; players should not assume it automatically copies every file associated with the installation. The same documentation notes that cross-platform behavior depends on how developers configure their cloud paths.",
+    "If the game offers a visible cloud-status indicator, check it before closing the launcher or shutting down the PC. If it does not, look for the game’s or platform’s own sync status and troubleshooting instructions. Avoid treating a successful game launch as proof that the latest save has uploaded. The useful confirmation is that the relevant sync has completed—not merely that the game is playable.",
+    "## Give the old PC one last clean sync",
+    "If you still have access to the machine where you last played, use it as the source of truth until you know what has synced. Connect it to the internet, open the game’s launcher, and let any pending synchronization finish. Then launch the game only if necessary to confirm the expected character, campaign, or checkpoint is present; close it normally and allow the launcher to complete any save upload afterward.",
+    "Offline sessions deserve special care. Steam warns that playing in Offline Mode can lead to a cloud conflict once the machine reconnects. Microsoft’s GDK documentation likewise describes local progress being uploaded after connectivity returns, while a separate device may have newer cloud data. If you played offline, do not immediately start the game on another PC and assume it will know which copy is right. First check the offline machine and preserve its save data if possible.",
+    "Also avoid creating extra progress on a second device until you have sorted out the status of the first. Every additional session can make the choice harder to interpret: there may now be several legitimate versions, each with its own timestamp. The goal is not to force a particular service to sync in a particular direction; it is to keep the known-good copy safe before asking the sync system to reconcile anything.",
+    "## Make a separate copy before removing files",
+    "For an important save, create a separate copy before uninstalling the game, deleting cloud data, or replacing the old PC. The copy should be somewhere outside the game’s installation and sync workflow, such as a different storage device or a backup location you control. A second folder that is still inside the directory you are about to erase is not a useful safeguard.",
+    "First, find the save location for that specific game and version. There is no single Windows folder that works for every PC title. Some games use a user folder; others may use a platform-managed location or a different arrangement. Check the game’s own support documentation or a reliable, game-specific reference, and make sure you have identified the progress files rather than only configuration files. If the title stores data in a format managed by its platform, do not assume that copying the visible installation folder captures the save.",
+    "Close the game before copying, so the files are less likely to change while you are making the backup. Copy the relevant save folder as a whole rather than selecting files by guesswork, and keep the original untouched until the copy is complete. Give the backup a clear name that records the game and date. This is a practical precaution, not a guarantee that every game’s save can be moved between installs or accounts; some titles may bind data to a platform or handle it through a service.",
+    "GOG’s support guidance offers a useful example of the principle: before removing saves from its cloud, it advises making a backup of the save files by navigating to the game’s save directory and copying them. The specific procedure applies to GOG games and its cloud feature, but the broader lesson is portable: make a separate copy before performing a destructive save-management step.",
+    "## Read a conflict as a choice, not a warning to dismiss",
+    "If a launcher presents a conflict, pause before choosing. Compare the timestamps with your actual play history: which device did you use most recently, was it offline, and did you wait for a sync after your session? Steam’s support guidance says the timestamps are useful only when considered alongside what the player did. A later timestamp alone may not be enough to identify the progress you want.",
+    "If you cannot tell which copy is right, preserve both before making a choice, when the platform or game makes that possible. Steam’s support page says the conflict dialog appears when local and cloud files differ, and warns that lost data may not be recoverable. That is a strong reason not to click through reflexively. If you still have the old PC, do not wipe it or remove its save folder until you have verified the chosen version on the destination machine.",
+    "Avoid repeatedly launching the game on different devices while the conflict remains unresolved. A launch may trigger another sync or create new progress, further complicating the comparison. Follow the platform’s instructions for that specific conflict, keep the independent copy untouched, and contact the game’s developer if the save location or meaning of the options is unclear. Platform support can explain its sync behavior, but the game developer may be better placed to clarify how that title handles its own files.",
+    "## Reinstall only after the destination is checked",
+    "Once the old machine has synced and you have a separate copy, proceed with the reinstall or transfer. Install the game and its launcher, sign in to the same account, and let any initial sync finish before starting a new session. Then check that the expected progress appears. If the game offers multiple profiles or save slots, verify the right one rather than assuming the first screen tells the whole story.",
+    "Keep the backup until the game has loaded the intended save and you have confirmed that progress is intact. If the cloud offers an older version, do not overwrite your separate copy in an attempt to repair it. A backup is most useful when it remains available through the troubleshooting process, not just while the reinstall is underway.",
+    "This routine is intentionally modest: verify cloud support, allow sync to finish, copy the actual save data, and check the result before deleting the source. It cannot make every title’s save portable, and it cannot recover data that is already gone. But it changes a reinstall from a one-way gamble into a process with a fallback—and gives you a better basis for choosing when two devices disagree."
+  ],
+  "date": "2026-12-22",
+  "image": "assets/covers/before-you-reinstall-how-to-protect-your-pc-game-saves-20261222.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Steam Support: Steam Cloud",
+      "url": "https://help.steampowered.com/en/faqs/view/68d2-35ab-09a9-7678"
+    },
+    {
+      "title": "Steamworks Documentation: Steam Cloud",
+      "url": "https://partner.steamgames.com/doc/features/cloud?l=english&language=english"
+    },
+    {
+      "title": "Microsoft Game Development Kit: Understanding the Game Saves sync flow",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/game-save/game-saves-syncing?view=gdk-2610"
+    },
+    {
+      "title": "GOG Support: How can I remove saves from the cloud?",
+      "url": "https://support.gog.com/hc/en-us/articles/360003905358-How-can-I-remove-saves-from-the-cloud?product=gog"
+    }
+  ],
+  "generatedAt": "2026-12-22T08:16:51.293Z"
+}

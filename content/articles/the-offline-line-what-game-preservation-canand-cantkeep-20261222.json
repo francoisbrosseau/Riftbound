@@ -1,0 +1,63 @@
+{
+  "id": "the-offline-line-what-game-preservation-canand-cantkeep-20261222",
+  "category": "GAMING CULTURE",
+  "title": "The Offline Line: What Game Preservation Can—and Can’t—Keep After a Server Shutdown",
+  "dek": "A game’s code can outlast its online world, but keeping a local copy playable and restoring multiplayer are different technical and legal challenges.",
+  "body": [
+    "GAMING CULTURE | December 22, 2026",
+    "## A game is more than its executable",
+    "When a game’s servers go dark, it is tempting to picture a single switch being flipped: the world disappears, and the only question is whether someone saved a copy. In practice, the playable experience may depend on several separate pieces—software on a player’s device, authentication systems, matchmaking, session coordination, and other services. A preserved game file may keep some of the work intact while leaving the social function that gave it life inaccessible.",
+    "That distinction matters because “preservation” can mean several things. An archive might preserve a playable copy for research. A player might be able to restore personal, local play. A group might want to recreate online multiplayer through replacement infrastructure. These aims overlap, but they are not interchangeable—and the permissions that apply to one do not automatically settle the others.",
+    "The question is especially relevant to games whose online functions are central to how they are played. A single-player title that checks a server before launching presents one preservation problem; a multiplayer game whose sessions depend on a publisher-operated service presents another. A backup can preserve bytes. It cannot, on its own, preserve the network relationships those bytes once relied on.",
+    "## What the current U.S. rule does—and does not—cover",
+    "U.S. copyright regulations include a narrow exemption for certain lawfully acquired, complete games when the rights holder has stopped providing access to an external server needed for authentication. In specified circumstances, the exemption permits circumvention to restore personal local gameplay. It also allows qualifying libraries, archives, and museums to restore a game in playable form for preservation, subject to conditions that include keeping access on the institution’s physical premises.",
+    "The regulation defines local gameplay as play on a computer or console, including locally connected devices, that does not use an online service or facility. That wording draws a practical line: restoring a game so it can run locally is different from rebuilding the online service through which players once met. The exemption covers particular anti-circumvention activity; it is not a general declaration that every use of an old game is lawful.",
+    "There are important limits in the rule’s terms. It concerns complete games lawfully acquired in the specified circumstances, and institutional preservation carries eligibility and access requirements. Those details matter: a game that still depends on copyrighted material stored on a server may not fit the same definition as a self-contained copy. Nor does the existence of a preservation exemption erase other copyright obligations. This is a description of a U.S. rule, not legal advice or a guide to what is permitted in other countries.",
+    "## The hard part is bringing the group back",
+    "Local play can rescue a slice of a game’s experience, but it does not recreate a community’s shared online space. In the current rule, “local” is expressly distinguished from play through an online service. A player may be able to get a lawfully acquired game running on a personal computer or console in the conditions described by the regulation, while the original network-dependent features remain unavailable.",
+    "A petition in the Copyright Office’s 2027 Section 1201 proceeding asks to expand the existing exemption for certain games after their external server functionality has been discontinued, materially degraded, or replaced. The petitioner proposes allowing the circumvention needed for a lawfully acquired game to interoperate with independently implemented replacement network infrastructure. The petition’s argument is that functions such as authentication, matchmaking, session setup, and multiplayer coordination need not always remain bundled into one publisher-controlled service.",
+    "That is a proposal, not a change in force. As of December 22, 2026, the Office’s published proceeding identifies “Video Games — Network Play” as a proposed class. The first comment round has passed, and the Office lists February 22, 2027, as the deadline for opposition comments. The next stages may refine or contest the request; no outcome should be treated as settled.",
+    "The petition also makes clear what it does not seek to authorize: unauthorized reproduction or distribution of games, access to the rights holder’s servers, or copying proprietary server software. It does not demand that a publisher continue running a discontinued service. That limited proposal leaves room for a real debate about what preservation should protect without pretending the law has already answered it.",
+    "## Preservation can mean keeping the evidence",
+    "The distinction between preserving a playable game and preserving the history around it is visible in the work of the Video Game History Foundation. Its library shares research materials, including development and promotional records, but says it generally does not collect retail games or provide researchers with game access. The organization also notes that copyright restrictions prevent it from sharing digital access to out-of-print games in the way researchers might want.",
+    "That does not make documents, artwork, manuals, production records, or old magazines a substitute for playing a game. It does show why preservation is larger than a binary choice between “the game survives” and “the game is lost.” Materials around a release can document how it was made, marketed, and understood, even when the playable software is unavailable. They can preserve evidence of a cultural object without preserving every condition of play.",
+    "The availability problem is substantial, though its most-cited measure needs careful framing. A study by the Video Game History Foundation and the Software Preservation Network reported that 87 percent of the classic U.S.-released games in its sample were not commercially available. The study examined a random list of 1,500 games from 1960 to 2009; it did not measure server shutdowns or establish how many games could be restored by fan-run networks. Its value here is as context: commercial availability alone does not guarantee that the history of the medium remains easy to access.",
+    "## The boundary is cultural, not just technical",
+    "A preserved game can be a historical artifact, a research tool, a playable object, or a place people once gathered. Those categories can pull in different directions. Museums and archives need secure, responsible access; players may care most about whether old sessions can happen again; rights holders may have concerns about control of software and network services. Treating all of those interests as if they were answered by one act of copying obscures the actual choices.",
+    "The pending network-play proposal focuses attention on a specific hinge: whether restoring a game’s ability to connect to replacement infrastructure should be treated differently from reproducing the game or taking over a publisher’s service. The petition argues that the original entitlement and authentication mechanisms could remain intact while an independently implemented service handles gameplay functions. Whether that distinction can be made clearly and safely across different games is part of what the rulemaking must examine, not a fact that can be assumed for every title.",
+    "For players, the practical lesson is to avoid conflating a backup with a permission slip or a functioning revival. A preserved file may be incomplete; a local restoration may not bring back online play; and a proposal under review is not permission already granted. For institutions, the challenge is equally specific: preserving a game in playable form under current U.S. rules is not the same as making it remotely available or recreating its networked life.",
+    "## What should survive a shutdown?",
+    "There is no single preservation target. Keeping software intact can matter; keeping a game playable can matter; preserving the records that explain its creation can matter; and keeping the possibility of shared play may matter too. The narrow U.S. exemption addresses only some of those needs. The current proposal asks whether network play deserves a more explicit place in that framework, while leaving its outcome open.",
+    "That is why a server shutdown is more than a technical event. It can remove a feature, a social setting, and a piece of a game’s historical record at once. Preservation begins by naming what is at risk—and by being precise about which parts can be saved under current rules, which require institutional care, and which remain subjects for debate."
+  ],
+  "date": "2026-12-22",
+  "image": "assets/covers/the-offline-line-what-game-preservation-canand-cantkeep-20261222.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Code of Federal Regulations, 37 C.F.R. § 201.40",
+      "url": "https://www.copyright.gov/title37/201/37cfr201-40.html"
+    },
+    {
+      "title": "U.S. Copyright Office: Tenth Triennial Section 1201 Proceeding, 2027 Cycle",
+      "url": "https://www.copyright.gov/1201/2027/"
+    },
+    {
+      "title": "Petition for New Exemption: Video Games — Network Play",
+      "url": "https://www.copyright.gov/1201/2027/petitions/proposed/Elkins-Class-10-Pet.pdf#page=2"
+    },
+    {
+      "title": "U.S. Copyright Office: Round 1 Comments",
+      "url": "https://www.copyright.gov/1201/2027/comments/"
+    },
+    {
+      "title": "Video Game History Foundation Library: Help",
+      "url": "https://library.gamehistory.org/help"
+    },
+    {
+      "title": "87% Missing: The Disappearance of Classic Video Games",
+      "url": "https://gamehistory.org/87percent/"
+    }
+  ],
+  "generatedAt": "2026-12-22T08:15:50.936Z"
+}
