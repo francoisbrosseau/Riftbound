@@ -1,0 +1,59 @@
+{
+  "id": "who-is-player-two-the-account-layer-behind-console-coop-20261223",
+  "category": "CONSOLE & CO-OP",
+  "title": "Who Is Player Two? The Account Layer Behind Console Co-Op",
+  "dek": "A second controller does not always create a second player identity. Knowing when to use a guest, when to set up a profile, and which permissions apply can prevent a co-op session from stalling before it starts.",
+  "body": [
+    "December 23, 2026 | CONSOLE & CO-OP",
+    "A co-op plan can seem settled: choose a game, connect another controller, and start. Then the title asks Player Two to sign in, an account restriction blocks a guest, or a newcomer discovers that their temporary identity will not carry forward. These are not obscure edge cases so much as signs that a console has to answer a basic question: who, exactly, is the second player?",
+    "That question matters because a controller is hardware, while a player identity can be a temporary guest, a local user profile, or an online account. Games do not treat those options uniformly. Planning around the distinction is a small, practical part of hosting: check the game’s requirements, select the appropriate identity, and understand what that choice does—and does not—promise.",
+    "## A controller is not an account",
+    "Connecting a second controller establishes an input device. It does not establish that the console or game has a player profile ready for it. Depending on the title and platform, Player Two may be able to join as a guest, select an existing profile, create a local user, or sign in to an online account. Some games may require a specific option; others may not offer all of them.",
+    "That difference is easy to overlook when the game’s first menu presents a simple “press to join” prompt. The prompt describes the next action, not necessarily the account rules behind it. If a title asks for a sign-in, that is not proof that every local co-op game needs an online account. It means this particular setup needs whatever identity or permission the title specifies. Checking its support page or instructions before inviting people is more useful than assuming that one console’s guest behavior applies everywhere.",
+    "## A guest is convenient—and temporary",
+    "Microsoft’s Xbox developer documentation offers a particularly clear example of what a guest can mean. A sponsored guest is a single-session identity backed by an Xbox user already signed in on the device. It can lower the barrier to joining local or online multiplayer, but the game must choose to support guests. The guest’s session ends if the guest or sponsoring player signs out, or the device shuts down.",
+    "The limitations are as important as the convenience. Microsoft says a guest cannot always be identified as the same person if they sign out and rejoin. Some Xbox services for long-term, player-specific data—such as achievements, statistics, or social relationships—do not support guests. Guests also inherit relevant privileges and parental controls from the sponsor. In other words, a guest is not simply a full account with fewer fields filled in; it can be a deliberately short-lived way into a session.",
+    "For a one-off visit, that may be exactly what a group wants. Nobody needs to create a permanent profile just to try a local match. But a host should not promise that a guest will keep a distinct record, unlocks, or identity after the session. Those outcomes depend on the game’s design and which account features it uses.",
+    "## A profile gives the console a more durable player",
+    "Nintendo’s Switch 2 guidance describes a different layer: individual user profiles on the console. The company says each player can create a user account to manage personal settings and save data, with up to eight user accounts on a system. A Nintendo Account can be linked to a console user to access online services; Nintendo’s instructions also describe creating a user without signing in to a Nintendo Account.",
+    "That distinction makes profiles useful even when the immediate plan is local play. A profile gives the system a named user to select, rather than relying solely on a temporary guest identity. Nintendo says save data is generally associated with an individual user and warns that deleting a user deletes the save data associated with it. But that platform-level relationship should not be mistaken for a guarantee about every game’s co-op progress: the title decides what it records for each participant.",
+    "A good rule of thumb is to create or select a profile when someone expects to return and wants a consistent identity on that console. For a brief drop-in, a guest may be simpler—if the game supports it and the host is comfortable with its limits. Neither choice is automatically best for all players or all games.",
+    "## Online play adds another permission check",
+    "Local participation and online participation are not interchangeable. Nintendo says linking a Nintendo Account to a user enables network features such as online play. Its guidance therefore helps separate “this person has a console user” from “this user can use the platform’s online services.” The game may impose additional requirements, so the presence of a local profile alone does not establish eligibility for every online mode.",
+    "Family and account settings can also shape what a player can do. Xbox’s family guidance says a parent using the family group can change a child account’s privacy and online settings. Microsoft’s guest documentation adds that sponsored guests inherit applicable limits from their sponsor. A guest is not a reliable workaround for a restriction: it may inherit the very permissions that constrain the session.",
+    "On PlayStation 5, the family manager can disable new user creation and guest login through the console’s restrictions. That setting exists for household account management, but it has a practical consequence for a spontaneous visit: the host may need to check the console before the group arrives. The useful point is not that restrictions should be loosened; it is that hosts should know which account is being used and ask the account manager about any change.",
+    "## The five-minute player-two check",
+    "Start with the title, not the controller. Confirm whether it supports the kind of co-op planned—local or online—and whether its instructions specify guest access, a separate profile, or an online sign-in. Then connect the second controller and check which user is assigned to it. If the console offers a guest option, treat that as a session choice, not proof that the game will save Player Two’s individual progress.",
+    "For a returning player, select their own profile rather than casually using the host’s. On Nintendo, linking a Nintendo Account is relevant to online platform services; on Xbox, a guest’s relationship to the sponsor affects inherited permissions and persistence. On PlayStation, confirm that guest login or user creation has not been disabled. If the player is a child, ask the responsible adult to review the settings instead of changing them to get past a prompt.",
+    "Finally, test the actual join flow before the main event: reach the game’s co-op lobby or local join prompt, confirm that both players appear, and verify that the chosen mode is the intended one. This is not a promise about save behavior. It is a low-effort way to catch a missing profile, unsupported guest option, or sign-in requirement while there is still time to choose another plan.",
+    "## Make the account choice part of hosting",
+    "Console interfaces often make player identity look like a backstage detail. In co-op, it determines whether a person can enter, which permissions they bring with them, and whether the system can recognize them consistently. Guests optimize for low friction; profiles optimize for continuity. Neither replaces checking the game’s own rules.",
+    "That makes the best pre-game question simple: is this a single-session guest, or a player who should have an identity of their own on this console? Answering it before the invite is accepted turns account setup from an awkward interruption into ordinary preparation. And it keeps the promise modest and honest: the player can join under the conditions the game and platform actually support."
+  ],
+  "date": "2026-12-23",
+  "image": "assets/covers/who-is-player-two-the-account-layer-behind-console-coop-20261223.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Guest users overview — Microsoft Game Development Kit",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/user/users-guest-overview?view=gdk-2604"
+    },
+    {
+      "title": "How to Link a Nintendo Account to Nintendo Switch 2 or Nintendo Switch — Nintendo Support",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22406"
+    },
+    {
+      "title": "Nintendo Switch 2 Data Management FAQ — Nintendo Support",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68447/"
+    },
+    {
+      "title": "How to prevent your child from changing parental controls — PlayStation Support",
+      "url": "https://www.playstation.com/en-us/support/account/prevent-parental-control-change/"
+    },
+    {
+      "title": "Xbox family settings: peace of mind for parents — Xbox",
+      "url": "https://www.xbox.com/en-US/family-hub/"
+    }
+  ],
+  "generatedAt": "2026-12-23T10:58:17.312Z"
+}
