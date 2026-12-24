@@ -1,0 +1,56 @@
+{
+  "id": "when-coop-friends-dont-match-the-balancing-act-behind-a-20261224",
+  "category": "CONSOLE & CO-OP",
+  "title": "When Co-Op Friends Don’t Match: The Balancing Act Behind a Shared Campaign",
+  "dek": "A level gap and a difficulty gap are different problems. The best co-op systems recognize both—and let friends meet in the same adventure without forcing them into identical experiences.",
+  "body": [
+    "CONSOLE & CO-OP | December 24, 2026 | Feature 5 of 5",
+    "## The uneven-party problem",
+    "A co-op group rarely arrives as a perfectly matched unit. One player may have spent a weekend leveling a character; another may be starting fresh. One friend wants a punishing fight, while another would rather enjoy the story without every encounter becoming a test. Sometimes the mismatch is less dramatic: one person can play for two hours, another only has time for a mission. The practical question is not simply whether a game lets them join. It is what the game changes when they do.",
+    "Those are separate design problems. Character-level scaling can make a high-level player’s presence less overwhelming for a lower-level friend. A difficulty setting can tune the challenge a player prefers. Party-size scaling adjusts the encounter to the number of people present. These systems can complement each other, but they are not interchangeable. A game that adjusts enemies for four players has not necessarily solved the problem of one player being much stronger than the rest. A game that scales enemies to character level has not necessarily addressed different tolerance for difficulty.",
+    "That distinction matters because “balanced” can mean several things: comparable threat, similar opportunity to contribute, a shared pace, or simply a way for friends to play together. Those aims can conflict. A feature page can say what a game intends to adjust; unless it explains the underlying rules, it cannot tell us exactly how the system behaves in every encounter. The useful question for players—and designers—is which mismatch a particular system is built to address.",
+    "## One adventure, separate challenge",
+    "Borderlands 4 gives a current example of two ideas being presented together. Its 2K product description says that level scaling and individual difficulty help keep the party together. Xbox Wire’s feature on the game likewise describes co-op with level scaling and individual difficulty. Together, those first-party descriptions support a clear, limited point: the advertised approach recognizes both character progression and a player’s preferred challenge as relevant to co-op.",
+    "The wording is important precisely because it does not disclose a formula. It does not, by itself, tell us whether enemies are adjusted separately for each participant, how individual difficulty affects a shared encounter, or what happens at every boundary between levels. It would be a mistake to turn a concise product description into a technical account. What can be said is that the design promise separates two pressures that older or simpler approaches might treat as one: a gap in progression and a gap in appetite for challenge.",
+    "That separation is a useful standard for evaluating any co-op pitch. Ask whether “scaling” means enemies change with player levels, party size, difficulty preference, or some combination. Then ask whether the game says what stays common. Players still need to coordinate around the same objectives and moments, even if the challenge is described as individual. Public descriptions should be read as statements of intended features, not as guarantees of a perfect experience for every combination of friends.",
+    "## Scale the group—or the characters?",
+    "Stolen Realm offers a different, clearly described model. Xbox Wire says its battles scale based on the number of players involved, and that players can join or leave during the same playthrough. The feature describes the game adapting its challenge to how many people are playing. That is party-size scaling: the stated variable is the number of participants, not an individual player’s level or preferred difficulty.",
+    "This approach addresses a real co-op nuisance. If a group’s headcount changes, the game can respond rather than treating a two-person encounter exactly like a six-person one. But player count is only one dimension of a group. Two parties of the same size may have different levels of experience, different builds, or different ideas of what feels fair. A headcount adjustment cannot automatically resolve all of those differences.",
+    "The contrast is not a contest with one universal winner. Party-size scaling may be a natural fit when the main issue is that more or fewer people are taking part. Level scaling speaks to disparities in character progression. Individual difficulty, as Borderlands 4’s product copy describes it, addresses a different preference problem. A thoughtful system can use more than one tool, but naming the tools distinctly helps players know what kind of accommodation to expect.",
+    "## What happens when a person leaves?",
+    "A player dropping out exposes another edge of the balancing question. The group loses more than a number: it may lose a role, a source of damage, a support ability, or simply the person who was keeping a new player oriented. A change in enemy numbers alone may not replace what that teammate contributed.",
+    "Halo 5: Guardians provides an older example of addressing both sides. Xbox Wire reported that the campaign’s difficulty scaled with the number of human players and that, when a player left, an AI-controlled teammate would take their place. This is useful as a design example, not evidence that every game handles departures this way. It shows two distinct responses: alter the challenge in relation to the human party, and provide a substitute body so the remaining players do not lose a squad member altogether.",
+    "Neither response removes every awkward case. A substitute character may preserve combat capacity without preserving a friend’s particular role or decision-making. And a group-size adjustment may not instantly restore a fight’s rhythm. That is why the transition itself matters. When a player joins or leaves, a game has to decide whether to make the change immediately, at a safe point, or between encounters. The sources here establish examples of scaling and substitution; they do not document one standard rule for when such changes occur.",
+    "For players, the practical lesson is modest: before a long session, find out whether the game allows mid-campaign joining and leaving, and whether its co-op description names party-size or level adjustments. If a friend’s departure would strand the group in an encounter designed around a full roster, agree on a stopping point rather than assuming the game will rebalance perfectly.",
+    "## Fair does not have to mean identical",
+    "Co-op balance is often misunderstood as making every player face the exact same numbers. But identical conditions can produce unequal experiences. A high-level character and a new character may enter the same fight with very different capabilities. Two friends may see the same encounter, yet one wants more resistance and the other wants less. If fairness means both people can participate meaningfully, sameness may not be the right target.",
+    "At the same time, completely separate tuning has limits. A shared campaign depends on common stakes: teammates need to know what threat they are facing and what success means. A system that adjusts too much in isolation could make coordination harder to understand. The design challenge is to preserve a readable shared situation while accommodating differences that are individual. The available Borderlands 4 descriptions point to level scaling and individual difficulty as separate features, but they do not explain exactly how the game reconciles those aims. That uncertainty is a reason to be precise, not to speculate.",
+    "Players can make their own small version of the same distinction. Before starting, talk about the kind of mismatch the group actually has. Are characters at different levels? Is someone looking for a tougher challenge? Does the group’s size change from session to session? A game’s feature description may answer one of those questions and leave the others open. Knowing which it answers can prevent disappointment—and help friends choose a campaign that fits their group.",
+    "## A better pre-game checklist",
+    "A useful co-op checklist has three questions. First: does the game adjust for character progression, party size, or both? Second: does it offer individual difficulty options, and what does the official description actually say those options do? Third: if someone joins or leaves, does the game advertise a replacement or a change to the encounter? If the available documentation does not specify a detail, treat it as unknown rather than filling the gap with an assumption.",
+    "Then consider the group’s priorities. If the main goal is to bring a less-experienced friend along, level scaling may be the feature to look for. If attendance fluctuates, party-size scaling and drop-in/drop-out support may matter more. If friends disagree about how demanding combat should feel, individual difficulty is the relevant promise—but its precise effect should be checked in the game’s official materials. A single word such as “scaling” is not enough to establish all three.",
+    "The best co-op design does not have to erase every difference between friends. It has to make the differences legible and offer an appropriate response: progression support for level gaps, a challenge choice for preference gaps, and encounter adaptation when the group changes. Those are separate jobs. Recognizing that separation turns a vague claim of “balanced co-op” into a practical question players can actually answer before they set out together."
+  ],
+  "date": "2026-12-24",
+  "image": "assets/covers/when-coop-friends-dont-match-the-balancing-act-behind-a-20261224.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Borderlands 4 — 2K Store product page",
+      "url": "https://store.2k.com/game/buy-borderlands-4?drm=Playstation"
+    },
+    {
+      "title": "How Borderlands 4 is Being Built for Co-op from the Ground Up — Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2025/08/12/how-borderlands-4-built-for-co-op-ground-up/?ver=3.7.1"
+    },
+    {
+      "title": "Stolen Realm Brings a New Twist on Baldur’s Gate 3-Style Combat to Xbox — Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2024/03/15/stolen-realm-xbox/?ver=3.7.1"
+    },
+    {
+      "title": "Halo 5: Guardians Brings Teamwork to the Table — Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2015/10/30/halo-5-guardians-brings-teamwork-to-the-table/amp/"
+    }
+  ],
+  "generatedAt": "2026-12-24T09:07:49.355Z"
+}
