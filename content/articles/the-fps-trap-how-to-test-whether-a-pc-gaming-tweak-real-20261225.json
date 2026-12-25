@@ -1,0 +1,61 @@
+{
+  "id": "the-fps-trap-how-to-test-whether-a-pc-gaming-tweak-real-20261225",
+  "category": "PC & TECH",
+  "title": "The FPS Trap: How to Test Whether a PC Gaming Tweak Really Feels Better",
+  "dek": "PC & TECH | December 25, 2026. Average FPS can hide uneven frame delivery. A repeatable A/B test can help you tell whether a graphics change improved play—or just changed the summary number.",
+  "body": [
+    "## The number that doesn’t tell the whole story",
+    "A graphics setting looks easy to judge: change it, check the frame counter, keep the option that produces the bigger number. But average frames per second cannot describe every part of how a game is delivered. A run can average well while containing bursts of slow frames; another can average slightly lower but deliver its frames more evenly. If the goal is a steadier-feeling game, the average alone leaves out important evidence.",
+    "Frame time—the time taken between frames—is a useful companion to FPS. PresentMon’s documentation distinguishes time between presents from time between changes to what is displayed. Those measurements describe different points in the pipeline, and the difference matters when a frame is rendered but not shown in the way a player expects. An overlay number is a clue, not a complete account of motion on screen.",
+    "That makes a settings comparison a small experiment, not a hunt for the biggest benchmark result. The practical question is not simply “Did the number go up?” It is: under comparable conditions, did this one change make performance measurably better in the part of the game I care about, without an unwanted visual or responsiveness cost?",
+    "## Choose a test that resembles your play",
+    "Start with a scene you can repeat. A built-in benchmark is convenient, but it may emphasize a cutscene, camera angle, or scripted sequence unlike the gameplay that matters to you. PC Gamer’s performance-analysis guide makes this representativeness problem explicit: a test should reflect the way a game is actually played, not merely produce a tidy result. A short, repeatable route through a real level can sometimes answer a personal settings question better than a polished benchmark sequence.",
+    "Pick a stretch with recognizable start and end points and a similar mix of movement, combat, effects, or traversal each time. Avoid comparing a quiet corridor with a busy fight. If the game has random encounters or changing weather, try a different section or accept that the result will be less controlled. The aim is not laboratory perfection; it is to reduce obvious variation so a setting change has a fair chance to show its effect.",
+    "Write down the game version, resolution, graphics preset, display mode, frame cap, and any upscaling or frame-generation options in use. Keep them unchanged except for the one setting being tested. A game update, driver change, background task, or altered cap can affect a comparison. This is why professional testing procedures document conditions and retest comparable configurations rather than treating one isolated run as conclusive.",
+    "## Make the comparison an A/B test",
+    "Record a baseline with the current setting. Then change only the option you want to evaluate and repeat the same scene. If you change shadows, resolution, upscaling, and a frame cap together, the capture may show that the whole bundle changed performance, but it cannot tell you which choice caused what. One variable at a time takes longer; it also produces information you can reuse.",
+    "Run each configuration more than once. A practical home test might use three passes per setting, with the same capture window each time. That number is a useful procedure, not a magic threshold: if runs vary substantially, collect more or choose a more repeatable sequence. Alternate the order when possible—baseline, changed setting, then baseline again—so a one-way drift, such as a changing scene or rising background load, is easier to notice.",
+    "Keep the capture window consistent. Don’t include a menu in one result and gameplay in another, and don’t compare a warm-up pass with a later pass if the game’s first traversal behaves differently. TechSpot’s benchmarking guide describes using graphs and frame-by-frame data to inspect how performance changes through a test. For a player, the same principle is simple: compare equivalent portions, not just whichever total appears after each run.",
+    "## Capture more than average FPS",
+    "Choose a capture tool that exposes the measures you need. Intel’s PresentMon project describes per-frame performance data, including CPU, GPU, and display-related timing measures. NVIDIA’s FrameView guide lists average FPS, low-percentile FPS, PC latency, clocks, and utilization among the information it can report. CapFrameX documents charts, statistical views, and comparisons between captures. These are options for measuring and organizing a test—not guarantees that every metric will be available in every game or configuration.",
+    "For a settings A/B, begin with average FPS and a measure of slower frames, such as the tool’s reported 1% low or a frame-time graph. Check what the selected tool means by its label; do not assume every program calculates a “low” identically. A percentile summary can help expose a weaker tail that an average conceals, while the graph can show whether a poor result came from a sustained slowdown or one isolated spike.",
+    "Read the units as well as the labels. FPS is a rate; frame time is measured in milliseconds. Lower frame time generally means less time between frames, but presented-frame timing and displayed-frame timing are not interchangeable. If a title uses frame generation, a displayed-FPS counter may tell a different story from the rate at which the game itself renders frames. Record the same metric from the same tool for both configurations, and state which one you used.",
+    "## Look for a result that survives comparison",
+    "Put the runs side by side. Compare the typical result across passes, then inspect how much each pass varied. If one version wins only because of a single unusually strong run, that is weak evidence. If its average and low-percentile results improve repeatedly, and the frame-time trace has fewer or shorter slow sections, the case is stronger. You do not need to calculate an elaborate score; a small table of run results and a few consistent metrics can be enough.",
+    "Also check the cost. A setting might improve frame delivery but make image quality worse in a way you notice, or raise performance while doing nothing useful because the game is already limited by a frame cap. Conversely, an option that barely changes the average could still reduce an occasional hitch. Decide what matters before testing: steadier traversal, faster response, quieter fans, or a visual feature you are willing to pay performance for. “Better” depends on that purpose.",
+    "Do not use a single spike as a diagnosis. A long frame can come from many causes, including a game event or an unrelated system interruption. The test can tell you whether the outcome repeated under your conditions; it cannot, by itself, establish why a particular frame took longer. If the result is inconsistent, repeat the test and simplify it before drawing a hardware or software conclusion.",
+    "## Treat the overlay as an instrument, not the verdict",
+    "Measurement tools have limits. NVIDIA describes FrameView as a way to collect performance and power information across graphics cards and APIs, but its own guide notes that some measurements have specific requirements. PresentMon’s metric definitions also show why a label such as “FPS” needs context: presented and displayed rates answer different questions. A missing or unusual metric is not proof that a PC has a fault; it may reflect how the game, display path, or measurement source exposes data.",
+    "Overlays can also distract from the test itself. Use them to mark or capture a run, then inspect the results afterward. Keep the capture method the same between passes, avoid stacking multiple monitoring overlays unless necessary, and note if a tool’s measurement capability is unavailable. The point is a fair comparison, not collecting every number an interface can display.",
+    "Finally, do a sanity check with your own eyes. A useful capture narrows a question; it does not replace play. If a small statistical gain is invisible in the scene and the image becomes less appealing, there may be no reason to keep the change. If the trace looks cleaner but you still notice uneven motion, test a different route or confirm that the measurement corresponds to displayed frames. Personal preference is not a failed benchmark—it is part of the decision the benchmark is meant to inform.",
+    "## A better rule for the next tweak",
+    "Before changing a setting, decide what improvement would count. Reproduce the same scene, hold the other options steady, record the same metrics, and repeat the passes. Then compare averages, slower-frame behavior, and the trace—not just the largest FPS readout. If the result is mixed, say so and test again rather than forcing a winner.",
+    "That routine turns performance tuning from a sequence of guesses into a modest, useful experiment. It will not prove that one setting is universally best, and it will not explain every hitch. It can answer a more practical question: on this PC, in this game, in this repeatable situation, did this change deliver a result worth keeping?"
+  ],
+  "date": "2026-12-25",
+  "image": "assets/covers/the-fps-trap-how-to-test-whether-a-pc-gaming-tweak-real-20261225.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "PresentMon Capture Application documentation",
+      "url": "https://github.com/GameTechDev/PresentMon/blob/main/README-CaptureApplication.md"
+    },
+    {
+      "title": "FrameView 1.7 User Guide",
+      "url": "https://images.nvidia.com/content/geforce/technologies/frameview/frameview-1-7-user-guide-web-version.pdf#page=3"
+    },
+    {
+      "title": "CapFrameX Features",
+      "url": "https://www.capframex.com/features"
+    },
+    {
+      "title": "PC Gamer: Gaming performance analysis 101",
+      "url": "https://www.pcgamer.com/gaming-performance-analysis-101/"
+    },
+    {
+      "title": "TechSpot: Benchmarking Your PC: A Guide to Best Practices",
+      "url": "https://www.techspot.com/article/2013-benchmarking-your-pc/"
+    }
+  ],
+  "generatedAt": "2026-12-25T10:05:04.860Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "the-odds-on-the-table-how-rpgs-can-make-risk-legible-wi-20261225",
+  "category": "RPG",
+  "title": "The Odds on the Table: How RPGs Can Make Risk Legible Without Spoiling the Role-Play",
+  "dek": "A percentage can clarify a risky check—or turn a character’s uncertain moment into a spreadsheet. The best RPG interfaces make probability understandable, failure meaningful, and the choice still yours.",
+  "body": [
+    "December 25, 2026 | RPG",
+    "## The number beside the choice",
+    "A dialogue option can look like a promise: persuade the guard, calm the witness, bluff the magistrate. Then a die rolls, the attempt fails, and the player discovers that the sentence they chose was less certain than it sounded. The interface has a narrow window to help: before commitment, when information can still change the decision, and after resolution, when the player wants to understand what happened.",
+    "That makes probability display more than a combat convenience. In a role-playing game, a check translates a character’s abilities and circumstances into an outcome the player may not be able to predict. Showing an exact percentage is one answer. Hiding the number preserves uncertainty, but can leave the player unable to distinguish an intentional gamble from an opaque rule. The practical design question is not simply “Should the game show the odds?” It is: what does the player need to know to choose knowingly, without being handed knowledge the character could not have?",
+    "The tension is visible in a 2022 *Sacred Fire* development update. Its team described testing an interface that mixed icons and percentages, reserved percentages for certain high-stakes choices, and let players return to a numbers-focused display. The update records a design experiment, not proof that the experiment worked. Its value is the question it poses: perhaps odds belong where a failed roll could sharply alter a scene, while routine uncertainty can remain in the fiction.",
+    "## A percentage is a promise",
+    "A displayed chance is a compact claim about the game’s rules. If the interface says 70 percent, the player reasonably expects a model of the actual roll—not a vague mood indicator. That model may have to account for the relevant skill, temporary bonuses, advantage or disadvantage, enemy defenses, and any rule that changes the result. If the number excludes something decisive, it teaches the wrong lesson. If the calculation is right but its basis is hidden, it can still feel arbitrary.",
+    "In a simple hypothetical, a fair twenty-sided die succeeds on a result of 15 or higher on 30 percent of rolls: six faces out of twenty. Real RPG checks can layer modifiers and special rules onto that basic picture, so their displayed probability needs to describe the complete resolution, not just the die. Players should not have to reverse-engineer the chance from a character sheet and a tooltip while a conversation waits.",
+    "In a Shacknews interview, *Pillars of Eternity* director Josh Sawyer discussed why a hit percentage can help players, while also noting that the number alone may not explain why an action has that chance. The target’s particular defense can matter: a low chance against one defense does not automatically mean every available approach is poor. In that sense, odds are an answer to “How likely?” but not necessarily to “Why?” A useful interface should offer both, with the explanation available when wanted rather than forcing every player to parse a block of arithmetic.",
+    "## Let the character and the player know different things",
+    "Uncertainty is also a role-playing resource. A player deciding whether their practiced diplomat should attempt a delicate appeal may want to inhabit the character’s confidence—or doubt. A precise percentage can puncture that scene by making the choice feel like optimization. But concealing every clue can produce a different break in immersion: the player must act without any sense of what their character knows.",
+    "The answer need not be a universal toggle between “spoiler” and “mystery.” An RPG can layer its signals. A short label such as “favorable,” “uncertain,” or “unlikely” can convey a broad reading; a detailed probability and modifier breakdown can live behind a hover, button press, or accessibility setting. The character-facing layer might communicate confidence in-world, while a separate inspection layer exposes the mechanical calculation. The important distinction is honest labeling: a qualitative cue should not pretend to be an exact probability.",
+    "The *Sacred Fire* update is useful here because it describes selective disclosure as a deliberate experiment, and says players could switch to a more numerical interface. It does not establish a rule every RPG should follow. A tightly authored conversation may benefit from keeping uncertainty alive; a tactical game built around probabilistic decisions may make exact odds central to its identity. Letting players choose the level of detail can serve both without forcing one philosophy onto every scene.",
+    "## Odds cannot explain the cost of failure",
+    "A 20 percent chance to fail means something different when failure costs a little time, starts a fight, changes a relationship, or closes a path. The percentage describes likelihood, not consequence. An interface that gives the first number while obscuring the second has made the roll legible only halfway.",
+    "Larian’s official *Baldur’s Gate 3* Community Update #11 offers a concrete example of the distinction. It said some especially harsh or dramatic dialogue checks had been rebalanced so that one difficult roll would be less likely to end an entire situation, while preserving the possibility that a serious scene merited a serious check. The same update cited player outcomes in an Owlbear encounter and explained that the team adjusted the difficulty to better reward investment in Animal Handling. That is evidence of a developer examining check outcomes and stakes—not a universal formula for tuning every conversation.",
+    "A good interface need not reveal every future branch. It can still distinguish the nature of the risk: a failed attempt may worsen the current exchange, consume a resource, or make the situation more dangerous. Designers should be cautious about labels that promise a specific result when a branching scene can vary. But players benefit when a game signals whether they are risking a minor setback or a potentially irreversible turn. The goal is not to drain surprise from a story; it is to keep surprise from being confused with an undisclosed rule.",
+    "## The roll should leave a receipt",
+    "The moment after a check matters almost as much as the prompt before it. If a roll fails, the player needs a way to tell whether the cause was a low die result, an inadequate modifier, a disadvantage, or a rule they did not know existed. A readable log can turn frustration into learning. It should let players inspect the outcome without demanding that everyone study a combat transcript.",
+    "Larian’s Patch 8 notes for *Baldur’s Gate 3* document one small example of post-check feedback: after a successful Perception check, the discovered item now pings on the minimap and appears in the combat log. That change does not answer what information the game should show before every roll. It does illustrate a related principle: when a hidden check produces a useful result, the game can make that result observable instead of leaving players to guess whether their character noticed anything.",
+    "A strong log is therefore not just a ledger of numbers. It is an optional explanation layer. The immediate scene can stay dramatic; players who want to understand the system can inspect the roll afterward. That separation respects both pacing and curiosity. It also helps developers diagnose trust problems: if players repeatedly misunderstand why an outcome occurred, the interface may be hiding an important rule even when the arithmetic is correct.",
+    "## A practical standard for RPG checks",
+    "For designers, a workable standard is layered and consistent. First, make the action’s intent clear: what is the character trying to do? Next, communicate the level of uncertainty before the player commits, using exact odds when the game’s rules can calculate them reliably and a clearly identified qualitative cue when they cannot—or when the design intentionally preserves uncertainty. Then make the basis of the estimate inspectable: relevant skill, bonuses, penalties, and the target or difficulty. Finally, distinguish chance from stakes, giving a fair indication of the type of consequence without spoiling every branch.",
+    "Players should be able to set their preferred level of disclosure. Some want every modifier on screen; some want the fiction first and the arithmetic on demand. Those preferences are not opposing definitions of role-play. They are different relationships to the same uncertainty. A game can preserve a default that suits its tone while providing a consistent way to inspect or hide extra detail.",
+    "This is a design recommendation, not a claim that a single interface has been proven best. The sources here offer developer documentation and design observations, not a controlled comparison of every possible presentation. The next step for any studio would be to test whether players understand the displayed risk, can explain a result afterward, and still feel that the decision belongs to their character.",
+    "## Keep uncertainty; remove the guesswork",
+    "RPGs do not need to turn every conversation into a probability market. Nor should they treat opacity as the only way to preserve drama. The useful boundary is between uncertainty the story wants the player to feel and uncertainty the interface accidentally creates. A character can be unsure whether a stranger is telling the truth; the player can still understand what a Persuasion check measures and what kind of trouble failure might bring.",
+    "Numbers do not eliminate agency. They can make agency more deliberate, provided they tell the truth about the rules and do not masquerade as a complete account of the stakes. When a game offers a clear choice, a fair picture of risk, and a way to learn from the outcome, the die remains uncertain. What disappears is the suspicion that the player was asked to gamble without knowing the game."
+  ],
+  "date": "2026-12-25",
+  "image": "assets/covers/the-odds-on-the-table-how-rpgs-can-make-risk-legible-wi-20261225.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Sacred Fire — Act 2 Progress and UI Testing",
+      "url": "https://store.steampowered.com/news/posts/?enddate=1659021021&feed=steam_community_announcements"
+    },
+    {
+      "title": "Beneath a Starless Sky: Pillars of Eternity and the Infinity Engine Era of RPGs — Shacknews interview with Josh Sawyer",
+      "url": "https://www.shacknews.com/article/103473/beneath-a-starless-sky-pillars-of-eternity-and-the-infinity-engine-era-of-rpgs?page=24"
+    },
+    {
+      "title": "Baldur’s Gate 3 Community Update #11 — Inspiration, Freedom & Pacifism",
+      "url": "https://baldursgate3.game/news/community-update-11-inspiration-freedom-pacifism_17"
+    },
+    {
+      "title": "Baldur’s Gate 3 Patch 8 notes — Steam announcement",
+      "url": "https://store.steampowered.com/news/posts/?appids=1086940&enddate=1746027003&feed=steam_community_announcements"
+    }
+  ],
+  "generatedAt": "2026-12-25T10:09:07.734Z"
+}

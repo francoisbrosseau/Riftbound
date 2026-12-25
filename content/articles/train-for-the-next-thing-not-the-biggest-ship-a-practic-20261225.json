@@ -1,0 +1,57 @@
+{
+  "id": "train-for-the-next-thing-not-the-biggest-ship-a-practic-20261225",
+  "category": "MMORPG",
+  "title": "Train for the Next Thing, Not the Biggest Ship: A Practical EVE Online Skill-Plan Guide",
+  "dek": "EVE Online’s real-time training can make every queue choice feel consequential. A flexible plan starts with one activity you want to try, checks what it actually requires, and leaves room to change course.",
+  "body": [
+    "2026-12-25 | MMORPG",
+    "A new EVE Online pilot can look at a ship they want to fly, open its requirements, and discover a ladder of skills leading somewhere much farther away than expected. That can make training feel like a long entrance exam: learn everything on the list, then finally begin playing. But a skill plan is better understood as a route map than a contract. The practical question is not “What should I train forever?” It is “What do I want to try next, and what is the shortest sensible path to trying it?”",
+    "That distinction matters in EVE because character training proceeds in real time, including while a player is offline. The system rewards planning, but the game’s range of activities makes premature specialization a poor substitute for deciding what is fun. The useful skill plan is one that helps a player take a next step while keeping the next decision open.",
+    "## The queue is a timetable, not a play schedule",
+    "CCP’s Skill Training guide describes training as a real-time process and says players can queue skills to cover time away from the game. It also explains that training speed is affected by two character attributes for each skill, with clone state and other factors affecting the rate. Those mechanics can make the queue feel like the central measure of progress. It is not. It records character training, not a player’s readiness to participate in an activity.",
+    "A character can still learn the game while a long-term skill trains in the background. The EVE University beginner guide recommends focusing on skills that improve what a player is doing now or unlock a ship or module they want to try. It also advises experimenting with activities before concentrating on one career. That is practical guidance, not a promise that every activity will be equally easy or lucrative: the point is to connect training choices to play choices.",
+    "So start with an activity, not a prestige target. “I want to try scanning and exploration,” or “I want to run missions in a sturdier ship,” gives a queue a reason. “I want the largest ship I can eventually fly” may produce a long list without explaining what the character will do along the way.",
+    "## Keep the plan separate from the queue",
+    "CCP’s Skill Plans and How They Work guide draws a useful distinction: a plan is an ordered list of skill goals, while the active queue is what the character is training. The official tool allows players to make a plan without first buying and injecting all of its skillbooks. Plans can have up to five milestones, and a saved plan can be moved into the training queue. That separation lets a player think through a possible route without immediately committing the active queue to every item on it.",
+    "Use that separation deliberately. A plan can describe a destination—such as trying a particular kind of ship or activity—while the queue contains only the next part that makes sense now. If a plan is shared by a corporation or another player, treat it as a starting point rather than a personalized prescription. A list can be technically valid and still assume a playstyle, ship, budget, or level of commitment that does not match yours.",
+    "The distinction also makes changing direction less dramatic. CCP’s beginner-facing skill-plan documentation describes saving personal plans and tracking progress. If an experiment changes your mind, the plan can be revised; the existence of a saved route does not make it your only route. Think in milestones you can evaluate, not a single all-or-nothing finish line.",
+    "## Read the requirement tree before filling the queue",
+    "A ship or module’s requirements panel is more useful than a copied list because it shows how the requirements relate. CCP’s Skill Requirements guide explains that the item’s directly required skills are distinct from prerequisite skills needed to train those direct requirements. In other words, not every name nested in the tree is itself a requirement for using the item. The interface also shows skill status and estimated training time based on the character’s current attributes.",
+    "That information supports a simple check before adding a long sequence: identify the item or capability you want, find its direct requirements, and then inspect the prerequisites that lead to them. Some of those prerequisites may unlock other useful options; others may be steps that matter only because they lead to this specific target. The panel helps distinguish the two, but it does not tell you which optional skills are worth training for your own goals.",
+    "Do not confuse being able to board a ship with being prepared for every situation in it. The requirement panel answers whether the stated skill conditions are met; it is not a guarantee about fitting choices, survival, or piloting. Those are separate questions to research through current fittings, activity guides, and advice from players familiar with the content. Keeping those questions separate prevents a long prerequisite tree from masquerading as a complete training curriculum.",
+    "## Choose a small experiment, then reassess",
+    "A practical first plan can be built around an experiment small enough to evaluate. Pick one activity you are curious about and one attainable ship or tool associated with it. Use the in-game requirements to see what the character lacks. Put those requirements in a plan, then add only the near-term portion to the active queue. Once the character can make a reasonable attempt, go try the activity rather than waiting for every related skill to reach its maximum level.",
+    "This approach follows the advice in EVE University’s getting-started guide: early training should support current play or unlock something the player wants to try, and players can change their queues as their interests develop. It avoids turning a career label into a permanent identity. A pilot who tests exploration, industry, or combat can learn which parts appeal to them before investing heavily in a specialized route.",
+    "After the test, ask a more useful question than “Did I train optimally?” Ask what slowed the activity down. Was there a specific module or ship feature you could not use? Did you enjoy the activity enough to pursue it further? Do you need a different tool, or simply more practice? A new queue should respond to an observed obstacle or a clear new goal—not to the assumption that every skill in a guide must be trained immediately.",
+    "## Use career plans as maps, not orders",
+    "CCP’s skill-plan documentation describes certified plans for broad paths including exploration, industry, and combat-oriented careers. These can provide a structured way to inspect relevant skills when a player has little context. They are especially useful as reference material: compare the plan with an actual goal, note what seems essential for the first attempt, and identify anything that appears aimed at later development.",
+    "But broad categories hide meaningful differences. Two players interested in combat may want different ships, activities, or levels of commitment. A plan designed to make progress toward a career path cannot know which activity you will enjoy, what equipment you already own, or what help your corporation may offer. Nor does a plan’s presence in the game make it a universal recommendation.",
+    "The same caution applies to advice lists outside the game. Use a guide to discover questions and vocabulary, then verify the actual item requirements in the current interface. The EVE University guide itself notes that EVE changes and that older information should be checked for currency. For an evergreen routine, trust the process—goal, requirement check, short queue, test, reassessment—more than any frozen list of skill names.",
+    "## Build in a review point",
+    "A skill plan becomes more useful when it includes a point at which you will reconsider it. CCP’s plan system supports milestones, which can frame a review around an objective rather than an arbitrary level of completion. For example, a milestone can represent reaching the point where you can test a chosen activity. After that, decide whether to extend the plan, switch to a different path, or spend time improving an existing capability.",
+    "This is also a defense against the “just one more prerequisite” spiral. The skill tree can show what leads to a target, but a player still has to decide how much preparation is worthwhile before attempting it. If a skill unlocks something you want now, it may be a sensible priority. If it only leads toward a distant possibility, park it in a plan until that possibility becomes a real intention.",
+    "No queue can replace learning how an activity works, and no route can guarantee a particular outcome. But a focused plan can keep training connected to play instead of letting the timer dictate the player’s goals. In EVE, a good first skill plan is not a declaration of the pilot you will become. It is a tool for reaching the next thing you want to try—and for making the next decision with better information."
+  ],
+  "date": "2026-12-25",
+  "image": "assets/covers/train-for-the-next-thing-not-the-biggest-ship-a-practic-20261225.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Skill Training — EVE Online Support",
+      "url": "https://support.eveonline.com/hc/en-us/articles/203217062-Skill-Training"
+    },
+    {
+      "title": "Skill Plans and How They Work — EVE Online Support",
+      "url": "https://support.eveonline.com/hc/en-us/articles/4406388028178-Skill-Plans-and-How-They-Work"
+    },
+    {
+      "title": "Skill Requirements — EVE Online Support",
+      "url": "https://support.eveonline.com/hc/en-us/articles/203280421-Skill-Requirements"
+    },
+    {
+      "title": "Getting Started in EVE Online — EVE University Wiki",
+      "url": "https://wiki.eveuniversity.org/Getting_Started_in_EVE_Online"
+    }
+  ],
+  "generatedAt": "2026-12-25T10:07:55.064Z"
+}
