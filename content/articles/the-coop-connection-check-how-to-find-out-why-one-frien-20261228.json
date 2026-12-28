@@ -1,0 +1,63 @@
+{
+  "id": "the-coop-connection-check-how-to-find-out-why-one-frien-20261228",
+  "category": "CONSOLE & CO-OP",
+  "title": "The Co-op Connection Check: How to Find Out Why One Friend Can’t Join",
+  "dek": "When both consoles appear online but a co-op session still fails, a careful sequence of tests can narrow the cause—without turning router settings into a guessing game.",
+  "body": [
+    "CONSOLE & CO-OP | December 28, 2026",
+    "An online co-op session can fail in a uniquely confusing way: both players are online, can message each other, and can launch the game, yet one invitation ends in a timeout or an empty lobby. The natural temptation is to blame the weaker Wi-Fi connection, or to start hunting through router settings. Neither guess is a diagnosis.",
+    "A better approach is to treat the failed session as a shared troubleshooting problem. Test the connection in layers, compare results on both consoles, and change one condition at a time. Nintendo’s support flow explicitly distinguishes trouble connecting to one particular player from trouble connecting to everyone; Riot’s console guide likewise starts with platform status and basic network checks before escalating. Together, those recommendations suggest a useful rule for game night: first find out where the failure begins, then decide who needs to act.",
+    "## First, describe the failure precisely",
+    "“Co-op doesn’t work” can mean several different things. The game might not show an invite, the invite might arrive but fail to open, matchmaking might stall, or the session might begin and then disconnect. Those are not interchangeable symptoms. Before changing anything, both players should note the exact point of failure, any error message, and whether the game reports that the other person is offline, unavailable, or incompatible.",
+    "That small bit of record-keeping keeps the group from mixing up separate causes. If the console cannot reach its online service, the game’s lobby is not yet the central issue. If the console reports a successful connection but only one title fails, the next questions are about that game’s settings, service status, or requirements. If one friend can join while another cannot, both players’ networks may be relevant.",
+    "Riot’s console guide recommends checking that other online services work and that there is no known platform outage before moving to local troubleshooting. That creates a simple first fork: if multiple online features fail, investigate the console or broader connection; if the failure is limited to one game or one connection between two players, keep the diagnosis narrower.",
+    "## Make it a two-player test",
+    "A connection problem between friends has two ends. Have both players run the network test built into their console and compare what it reports, rather than asking only one person to reboot equipment. Riot lists the PlayStation path as Settings > Network > Settings > Test Internet Connection, and the Xbox path as Settings > General > Network settings > Test network connection. Keep the result and any displayed error code; don’t rely on a vague recollection that the test “looked fine.”",
+    "Nintendo’s support guidance is especially useful here: when the issue occurs only with a specific player, it says that player’s network may be involved and recommends that they try the same troubleshooting. If a player cannot connect to anyone, their own network or router becomes a stronger possibility. If they can join others but not one particular friend, the two players should compare their results and test the same session again after one adjustment.",
+    "This does not prove that a particular person is at fault. It gives the pair a way to narrow the possibilities. One player can host while the other joins; then, if the game allows it, they can switch roles. A result that changes when the host changes is a useful clue to report to the game’s support team, not a universal explanation by itself.",
+    "## Separate the game from the platform",
+    "The console’s connection test is a checkpoint, not a verdict on every game server or every route between players. A console may reach its platform service while one game’s matchmaking or invite flow remains unavailable. Check the relevant platform’s service-status information, then confirm that the game and console software are current. Riot specifically advises checking for service outages and updating both the game and system software; Rebellion’s online-play guidance also points players toward current game and console updates.",
+    "Next, look at the game’s own setup. Rebellion advises co-op players to compare their connections and consider the geographical distance between them; its separate matchmaking guidance notes that a selected matchmaking region should match where the player is. These points are reminders to consult the game’s instructions, not a promise that changing regions will fix a failed invite. The available settings and rules differ by title.",
+    "If other online games work but one particular co-op game does not, take that evidence to the game’s support channel. Include the game mode, the step where the failure occurs, each player’s console test result, and whether either player can connect to someone else. A precise report is more useful than repeatedly retrying the same invite without recording what changed.",
+    "## Use Ethernet as an experiment, not a magic upgrade",
+    "Wi-Fi can make a connection less consistent, but “the internet is fast” does not tell the whole story. Nintendo’s guidance discusses latency and matchmaking timeouts as well as download speed. For a controlled test, connect one console to the router with Ethernet if possible, repeat the same invite, then return to the original setup if the result does not change. Riot recommends a wired connection as a way to help rule out Wi-Fi interference or signal issues.",
+    "The important part is changing only one thing. If both players reboot the router, switch networks, and alter game settings at once, a successful connection may be welcome—but the group will not know what helped. A short sequence is more informative: save the initial test results, try one wired connection, repeat the same session, and then compare. If the game still fails, restore the usual setup before moving on.",
+    "A temporary direct connection to a modem is a more advanced diagnostic step in Nintendo’s troubleshooting flow, not the default recommendation for every household. Network equipment and service arrangements vary. When a manufacturer or ISP is needed to guide router changes, follow their instructions rather than copying a setting from an unrelated game or platform.",
+    "## Read NAT results with care",
+    "NAT is one of the results a console may show, and restrictive network configurations can interfere with some multiplayer connections. Riot’s guidance notes that restricted NAT types can cause matchmaking and connection issues; Nintendo’s guide explains that certain NAT environments can make peer-to-peer connections difficult. That makes NAT worth recording when a test or game points to it.",
+    "But a NAT label is not a universal diagnosis. Platform terminology differs, and a label on one console does not, by itself, identify the exact problem between two players. Nintendo’s troubleshooting distinguishes among its own NAT categories; Riot describes PlayStation and Xbox labels separately. Don’t translate a grade from one platform into another or assume that every game uses the same connection method.",
+    "Be especially cautious with advice to open ports or alter router security. Such changes may be relevant to a particular game or network, but the sources do not establish one universal configuration for all console co-op. Start with the console’s own test and the game’s official guidance. If those point to a router issue, ask the router manufacturer or internet provider what applies to your equipment and connection.",
+    "## Check platform-specific details before changing settings",
+    "Some connection advice is tied to a particular console feature or configuration. For example, PlayStation’s internet setup page says PS5 supports IPv6 connections but not IPv6-only connections. That matters if a PS5 is using a router configured for IPv6 only; it is not a general fix to apply to every co-op failure or every platform.",
+    "Nintendo’s troubleshooting flow includes steps that may depend on the reported NAT type and network environment. Follow the current instructions for the console and situation in question instead of turning one platform’s suggested test into a blanket rule. The same caution applies to Remote Play instructions: they address remote access to a console, a different use case from joining an online co-op session, and should not be treated as universal co-op bandwidth or port requirements.",
+    "## Know when to stop troubleshooting",
+    "A sensible stopping point arrives when both consoles pass their tests, the platform services are available, the game is updated, and a controlled wired test still produces the same failure. At that stage, collect the error text and the results from both players, then contact the game or platform support team that best matches the evidence. If the problem also affects other devices or services, the ISP or network-equipment maker may be the more relevant next contact.",
+    "The practical payoff is not a guaranteed fix. No generic checklist can diagnose every title, router, or service interruption. It can, however, turn a frustrating “it won’t let us play” into a useful report: which console failed, at what step, with which test result, and under what connection conditions. That is a much better starting point for support—and a fairer way for two friends to troubleshoot together."
+  ],
+  "date": "2026-12-28",
+  "image": "assets/covers/the-coop-connection-check-how-to-find-out-why-one-frien-20261228.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Connection Troubleshooting Guide (Console) — Riot Games Support",
+      "url": "https://support.riotgames.com/en-us/2xko/performance/connection-troubleshooting-guide-console"
+    },
+    {
+      "title": "Unable to Connect With Others Online (Errors During Match-Making Process) — Nintendo Support",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22541/~/unable-to-connect-with-others-online-%28errors-during-match-making-process%29"
+    },
+    {
+      "title": "I can’t play online — Rebellion Help Centre",
+      "url": "https://support.rebellion.com/hc/en-gb/articles/24647928150813-I-can-t-play-online"
+    },
+    {
+      "title": "How to set up an internet connection on PlayStation consoles — PlayStation Support",
+      "url": "https://www.playstation.com/en-us/support/connectivity/internet-connect-playstation/"
+    },
+    {
+      "title": "How to troubleshoot Remote Play connection issues — PlayStation Support",
+      "url": "https://www.playstation.com/en-us/support/games/ps4-remote-play-connection-troubleshooting/"
+    }
+  ],
+  "generatedAt": "2026-12-28T16:43:45.205Z"
+}
