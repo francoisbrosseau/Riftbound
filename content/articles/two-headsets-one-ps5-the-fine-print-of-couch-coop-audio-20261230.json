@@ -1,0 +1,52 @@
+{
+  "id": "two-headsets-one-ps5-the-fine-print-of-couch-coop-audio-20261230",
+  "category": "CONSOLE & CO-OP",
+  "title": "Two Headsets, One PS5: The Fine Print of Couch Co-Op Audio",
+  "dek": "CONSOLE & CO-OP | December 30, 2026. Sony documents simultaneous use of two wireless headsets on PS5—but that isn’t the same as promising separate audio mixes for each local player.",
+  "body": [
+    "A second player joining a console game creates a small audio puzzle: should both people listen through the television, share a headset, or each wear their own? The last option sounds simple, but “two headsets connected” and “two players each get the audio they want” are not necessarily the same promise. The distinction matters if someone is shopping for equipment, trying to keep a late-night session quiet, or expecting one player to hear game sound while another listens to voice chat.",
+    "Sony’s documentation gives PS5 owners a useful, specific starting point. The PULSE 3D wireless headset manual says that up to two wireless headsets can be used at the same time on PS5 or PS4. It also explains several audio controls. But that is not a universal compatibility guarantee for every headset, nor does the statement alone explain whether two local players can receive separate mixes. Treating those as different questions is the key to setting expectations—and avoiding a purchase based on an assumption.",
+    "## What Sony’s two-headset statement actually says",
+    "The clearest answer is in Sony’s PULSE 3D instruction manual: “You can use up to 2 wireless headsets at the same time” on a PS5 or PS4. That is a documented capability for the headset covered by that manual. It is solid ground for saying two compatible wireless headsets can be active together in that supported setup.",
+    "The wording has limits. It does not say that every wireless headset, USB adapter, or combination of products will work in the same way. Nor does it spell out a separate audio mix for each headset, or promise that one listener can hear game effects while the other hears only chat. The manual’s “up to two” statement establishes simultaneous headset use; it does not, on its own, answer every routing question a couch co-op pair might have.",
+    "The manual does describe controls for balancing game and chat audio on the PULSE 3D. It also warns that some games may have chat features incompatible with that headset function. That caveat is a reminder that a headset’s controls and a game’s audio behavior are not identical things. A feature described for the accessory should not be presented as a guarantee about every game’s implementation.",
+    "## Output settings are not a promise of separate mixes",
+    "PS5’s system settings let a player select an output device and choose what audio is heard through headphones. Sony’s support page places those options under Settings > Sound > Audio Output, and notes that the available settings can vary depending on the connected devices and configuration. It also cautions that not all devices work with the console.",
+    "That guidance is useful for setting up and troubleshooting a headset, but it does not say that each local player gets a separate system-level audio mix. A menu labelled “Output to Headphones” is not proof that two users can independently select different game, chat, or microphone feeds. The safe approach is to distinguish what the menu lets you choose from what a particular two-headset arrangement actually does.",
+    "Sony’s support page also explains that microphone input devices can be selected from the devices available to the console. That is a system setting—not a blanket promise that two microphones will be assigned to two local players in the way a specific game’s voice chat requires. If online chat matters, check both the console’s input options and the game’s own chat settings rather than assuming that a second headset automatically creates a second, fully separate chat station.",
+    "## Local multiplayer is another part of the setup",
+    "Headsets cannot make a game support couch co-op. The game still needs a local multiplayer mode, and its own rules determine how players join, what each person sees, and whether in-game voice chat is available. Sony’s PS5 support documentation says the console can use up to four controllers at once. That is a controller limit, not a promise that every game supports four local players—or that audio routes individually to each controller.",
+    "This difference is easy to overlook because one room can contain several layers of “multiplayer.” Two people may be playing locally on one console; one or both may also be connected to online players; and the game may have its own voice-chat controls. Those are separate functions. The PULSE 3D manual’s warning that some games may not support its chat/game balance control illustrates why it is worth checking the specific game rather than treating console-level headset support as the final word.",
+    "For players sitting beside each other, a headset microphone also changes how conversation happens in the room. The manual provides a physical mute control, and PS5 settings offer microphone controls. Those are practical tools, but neither source promises that every game handles local-player microphones in the same way. If the session includes online teammates, test the intended chat setup before the group depends on it.",
+    "## A sensible pre-game checklist",
+    "Start with the exact headset model, not a general label such as “wireless.” The PULSE 3D manual’s simultaneous-use statement is meaningful for that documented product, but Sony’s broader support page says compatibility varies. Confirm the product’s own instructions and console compatibility before assuming a second headset will join the first. Also follow the manufacturer’s pairing procedure; the manual’s two-headset limit is not a detailed guarantee for every possible adapter or connection combination.",
+    "Then check the PS5’s selected output device and headphone-output option. Test the game itself with both players present. Confirm that each person can hear what they need, that the game’s voice chat behaves as expected if it is part of the plan, and that microphone mute and volume controls are accessible. Try the combination before a long session, not after everyone has settled in and the group is waiting.",
+    "A wired headset connected to a controller can be another route to console audio: Sony’s support article on listening with headphones explains that audio played on the console can be transferred through the PlayStation controller’s audio jack. That does not establish that a wired-and-wireless combination will work in every arrangement, or that both will receive independently mixed audio. Treat it as an option to investigate for the devices you own, not an automatic workaround.",
+    "## Buy for the feature you can verify",
+    "The useful conclusion is neither “two headsets never work” nor “two players can each customize everything.” Sony documents simultaneous use of up to two PULSE 3D wireless headsets on PS5. Sony also documents system-level audio and microphone settings, while warning that device compatibility and available settings vary. The documentation reviewed here does not establish separate per-player audio mixes as a general PS5 feature.",
+    "That distinction gives players a practical standard. If the goal is simply to have two compatible listeners using headsets at once, Sony’s manual offers a specific supported case. If the goal is independent game-versus-chat balance, separate microphone routing, or different audio feeds for each person, verify those details for the exact headsets, console setup, and game before buying. A quiet living room is a reasonable goal; assuming that every part of the sound system is independently configurable is not.",
+    "For couch co-op, the best setup is the one that has been tested at the level the players actually need: two people, their intended headsets, their chosen game, and any voice chat they plan to use. The console’s compatibility page can get you to the starting line. The game and device instructions determine the rest."
+  ],
+  "date": "2026-12-30",
+  "image": "assets/covers/two-headsets-one-ps5-the-fine-print-of-couch-coop-audio-20261230.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Using your headset wirelessly with a PlayStation 5 console or PlayStation 4 console — PULSE 3D Instruction Manual",
+      "url": "https://www.playstation.com/content/dam/global_pdc/en/corporate/support/manuals/accessories/ps5-accessories/pulse-3d-wireless-headset/CFI-ZWH1_PULSE_3D_Instruction_Man%24en.pdf#page=8"
+    },
+    {
+      "title": "How to change audio settings on PS5 consoles",
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5-change-audio-output/"
+    },
+    {
+      "title": "PlayStation 5 Support",
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5/"
+    },
+    {
+      "title": "Listening in your bubble: combining the PS5 or PS4 with your headphones to enjoy content",
+      "url": "https://www.sony.co.uk/electronics/support/audio-video/articles/00262952"
+    }
+  ],
+  "generatedAt": "2026-12-30T14:29:34.387Z"
+}
