@@ -25,14 +25,26 @@ async function responseRequest(payload,label){
    if(attempt<2&&[429,500,502,503,504].includes(r.status)&&j.error?.code!=='insufficient_quota'){await wait(5000*(attempt+1));continue;}
    fail(label+': '+(r.status===401?'HTTP 401: replace invalid OPENAI_API_KEY repository Actions secret':(j.error?.code||r.status)));
   }
-  if(j.status!=='completed')fail(label+' response incomplete: '+j.status);
+  if(j.status!=='completed'){
+   // Never draft from a partial result. Log only provider metadata, not prompts or content.
+   const reason=j.incomplete_details?.reason??j.error?.code??'unspecified';
+   const details=JSON.stringify({status:j.status,reason,id:j.id,limit:payload.max_output_tokens,
+    output:j.usage?.output_tokens,reasoning:j.usage?.output_tokens_details?.reasoning_tokens});
+   if(j.status==='incomplete'&&reason==='max_output_tokens'&&payload.tools&&
+      payload.max_output_tokens===4000&&attempt<2){
+    console.warn(label+' hit its output limit; retrying once with a larger research budget. '+details);
+    payload={...payload,max_output_tokens:6000};
+    continue;
+   }
+   fail(label+' response incomplete: '+details);
+  }
   return j;
  }
 }
 async function call(prompt,label){
  // Tool-required research may return only a search call. Drafting is a separate,
  // schema-constrained response that retains the actual research context.
- const research=await responseRequest({model,input:'Research the following editorial assignment using web search. Retrieve at least two reliable exact pages, including primary publisher documentation where possible. Do not draft the article yet. Assignment: '+prompt,tools:[{type:'web_search_preview'}],tool_choice:'required',include:['web_search_call.action.sources'],max_output_tokens:4000},label+' research');
+ const research=await responseRequest({model,input:'Research the following editorial assignment using web search. Retrieve at least two reliable exact pages, including primary publisher documentation where possible. This step is source collection only. Return a compact evidence brief (up to 250 words) with exact URLs and facts for the next step. Do not write the article, outline, or cover brief. The writing and length instructions apply only to the later drafting step. Assignment: '+prompt,tools:[{type:'web_search_preview'}],tool_choice:'required',include:['web_search_call.action.sources'],max_output_tokens:4000},label+' research');
  const observed=[...(research.output||[]).flatMap(x=>x.action?.sources||[]),...(research.output||[]).flatMap(x=>x.content||[]).flatMap(x=>x.annotations||[]).filter(x=>x.type==='url_citation')];
  const normalize=s=>{const u=new URL(s);u.hash='';return u.href.replace(/\/$/,'')};
  const urls=[...new Set(observed.map(x=>x.url).filter(x=>x?.startsWith('https:')))];

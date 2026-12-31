@@ -74,3 +74,27 @@ test('invalid API credentials publish no partial articles or issue',()=>{
   assert.equal(fs.readdirSync(path.join(dir,'content/articles')).length,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('research retries only an exhausted output limit, once, and never drafts from incomplete data',()=>{
+ for(const [reason,expected] of [['max_output_tokens',[4000,6000]],['content_filter',[4000]],['unspecified',[4000]]]){
+  const dir=fixture();
+  try{
+   const mock=path.join(dir,'research-limit.mjs');
+   fs.writeFileSync(mock,`import fs from 'node:fs';
+    globalThis.fetch=async(url,{body})=>{
+     const req=JSON.parse(body);
+     if(!req.tools)throw Error('Unexpected draft');
+     fs.appendFileSync('limits',req.max_output_tokens+'\\n');
+     return {ok:true,json:async()=>({id:'incomplete-id',status:'incomplete',
+      incomplete_details:process.env.TEST_REASON==='unspecified'?null:{reason:process.env.TEST_REASON},
+      usage:{output_tokens:1234,output_tokens_details:{reasoning_tokens:987}}})};
+    };`);
+   const r=spawnSync(process.execPath,['--import',mock,publisher],{cwd:dir,env:{...process.env,OPENAI_API_KEY:'test-only',TEST_REASON:reason},encoding:'utf8'});
+   assert.notEqual(r.status,0);
+   assert.deepEqual(fs.readFileSync(path.join(dir,'limits'),'utf8').trim().split('\n').map(Number),expected);
+   assert.ok(r.stderr.includes('"reason":"'+reason+'"'),r.stderr);
+   assert.match(r.stderr,/"reasoning":987/);
+   assert.equal(fs.readdirSync(path.join(dir,'content/editions')).length,0);
+  }finally{fs.rmSync(dir,{recursive:true,force:true})}
+ }
+});
