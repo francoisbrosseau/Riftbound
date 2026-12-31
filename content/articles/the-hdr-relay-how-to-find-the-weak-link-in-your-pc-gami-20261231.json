@@ -1,0 +1,62 @@
+{
+  "id": "the-hdr-relay-how-to-find-the-weak-link-in-your-pc-gami-20261231",
+  "category": "PC & TECH",
+  "title": "The HDR Relay: How to Find the Weak Link in Your PC Gaming Picture",
+  "dek": "When a game looks washed out or crushed in HDR, the problem may sit in Windows, the game, or the display. A step-by-step method can help you identify the culprit before you start changing sliders at random.",
+  "body": [
+    "**PC & TECH | December 31, 2026 | Feature 2 of 5**",
+    "## Start with the signal, not the sliders",
+    "A PC gaming image passes through several hands before it reaches your eyes. The game renders a scene, Windows manages the display output, and the monitor or television interprets that signal using its own capabilities and picture settings. If those stages disagree, HDR can look strangely dim, lose shadow detail, or turn bright areas into featureless patches. Changing every control at once may make the picture look different, but it won’t tell you why.",
+    "The useful question is not simply whether HDR is “on.” It is whether the game, Windows, and display are using a compatible HDR path—and which stage is producing the unwanted result. Microsoft’s Windows HDR settings distinguish support for HDR games and apps from support for HDR video streaming. A display may handle one kind of HDR content without supporting the other. Check the selected screen’s capabilities before treating an HDR toggle in a monitor menu as proof that PC games are outputting HDR. (Microsoft Support, “Calibrate your HDR display using the Windows HDR Calibration app.”)",
+    "Keep three possible routes separate. A game may provide native HDR. Windows Auto HDR can add an HDR-style presentation to some SDR games on a compatible display. Or Windows may be in HDR mode while the game itself is still presenting SDR content. Microsoft describes Auto HDR as a way to expand the color range and brightness of certain older SDR games; it is not the same thing as a game having a native HDR mode. (Microsoft Support, “Use Auto HDR for better gaming in Windows.”)",
+    "## Identify what the game is doing",
+    "First select the screen you actually use for play in **Settings → System → Display → HDR**. Check the displayed capabilities, then open the game’s graphics or display menu. If there is a native HDR setting, see whether it becomes available when Windows HDR is enabled. Game behavior varies: RTINGS notes that some titles need Windows HDR enabled, while others manage HDR through their own implementation. The setting on the display alone cannot enable HDR in a game or in Windows. (RTINGS, “What Is HDR On A Monitor?”)",
+    "If the game is SDR-only, decide whether Auto HDR is appropriate. Microsoft’s control appears in the HDR settings for the selected display. Treat it as a separate presentation option, not as an automatic improvement for every older game. If Auto HDR makes the picture look less natural or interferes with the game’s original contrast, turn it off for that title and compare again.",
+    "Display mode can be part of troubleshooting, but it is not a universal fix. RTINGS reports that some setups may have trouble with HDR in windowed mode or after switching away from a full-screen game. Microsoft, meanwhile, documents Windows optimizations for compatible windowed games that can enable features such as Auto HDR. If the image changes after alt-tabbing or changing between fullscreen and borderless, repeat the same scene in each mode. The test tells you whether presentation mode is relevant to your setup; it does not establish that all games must run fullscreen. (RTINGS; Microsoft Support, “Optimizations for windowed games in Windows 11.”)",
+    "## Calibrate Windows as a baseline",
+    "Once Windows recognizes the display as HDR-capable for games and apps, use the Windows HDR Calibration app to establish a starting profile. Microsoft says the app uses three patterns recommended by the HDR Gaming Interest Group. They help determine the darkest visible details, the brightest visible details, and the display’s maximum brightness. The app needs Windows 11, an HDR-capable display with HDR enabled, and must run full-screen on the screen being calibrated. (Microsoft Support, “Calibrate your HDR display using the Windows HDR Calibration app.”)",
+    "Follow the on-screen directions, but don’t mistake calibration for a hardware upgrade. The app can help Windows map content to the display information it receives; it cannot give a panel greater brightness, deeper blacks, or better contrast than it physically has. Microsoft recommends running the process in the lighting conditions where the screen is normally used. Its guidance also cautions that increasing color saturation too much can make HDR look unnatural. A restrained starting profile is easier to evaluate than one tuned to make every color look vivid.",
+    "There is a wrinkle: the app’s visual prompts may not be a perfect guide for every display. RTINGS warns that some monitors and TVs perform their own tone mapping. If a display rolls off highlights gradually, following the app’s pattern literally can lead the PC to assume the screen is brighter than it really is. The PC and the display may then both remap the signal, leaving the image darker than intended. RTINGS’ recommendations depend on measurements of the specific display, so avoid copying a slider value from a different model or inventing a universal brightness number. If calibration makes the result worse, restore the previous profile and consult measurements or the manufacturer’s documentation. (RTINGS, “What Is HDR On A Monitor?”)",
+    "## Let the game set the scene",
+    "After Windows calibration, use the game’s own HDR controls if it provides them. Names and behavior differ, so a number that works in one title does not automatically transfer to another. The general task is to preserve important detail across the scene: dark areas should not collapse into black, while bright sources should retain shape and gradation rather than becoming a flat white patch.",
+    "Choose a repeatable scene containing both shadows and bright highlights. Change one game setting at a time, then revisit that scene. If the game has a built-in calibration screen, follow its instructions and compare the result in ordinary play. RTINGS notes that some games include tone-mapping sliders of their own. Those controls interact with the display and Windows profile, which is why piling on multiple adjustments at once makes diagnosis difficult. (RTINGS, “What Is HDR On A Monitor?”)",
+    "Keep a note of the original settings. If changing the game’s peak-brightness or white-level control improves highlights but erases detail elsewhere, revert that last change before touching Windows or the monitor. This simple one-change-at-a-time rule will not produce laboratory measurements, but it makes the process reversible and helps identify which layer matters.",
+    "## Check the monitor’s own processing",
+    "Next look at the display’s on-screen menu. Picture modes, HDR modes, and image-processing options vary between products, so there is no reliable universal menu path. RTINGS describes setups in which leaving the monitor’s HDR mode off while Windows HDR remains enabled produces a dull-looking picture. It also cautions that turning on a monitor’s HDR simulation without a corresponding HDR signal does not create true HDR metadata and can harm the image. Use the display’s manual to understand what its settings do rather than assuming every option labelled “HDR” means the same thing. (RTINGS, “What Is HDR On A Monitor?”)",
+    "For a clean test, temporarily disable extra enhancement processing and begin with a standard HDR picture mode. Microsoft notes that processing effects enabled by default can interfere with its calibration app and may be adjustable through the display’s on-screen menu. Once the signal works, try preferred picture settings one at a time. If a change creates halos, crushed blacks, or unnatural color, you can identify and undo it without starting the calibration process over. (Microsoft Support, “Calibrate your HDR display using the Windows HDR Calibration app.”)",
+    "A label or certification is not a promise that every HDR scene will look spectacular. Microsoft’s DirectX documentation says HDR display quality can vary greatly. RTINGS identifies contrast and black levels, brightness, and color as factors affecting the result. Software calibration can help the system interpret a display; it cannot make a screen’s physical limitations disappear. (Microsoft Learn, “Use DirectX with Advanced Color on high/standard dynamic range displays”; RTINGS, “What Is HDR On A Monitor?”)",
+    "## A repeatable five-minute check",
+    "When a game looks wrong, use this order rather than adjusting everything together:",
+    "1. Confirm that Windows reports HDR games and apps as supported for the selected display. 2. Check the game menu and decide whether you’re testing native HDR or Auto HDR. 3. Calibrate Windows once, conservatively, and keep track of the profile. 4. Adjust the game’s HDR controls using a repeatable scene. 5. Test the display’s HDR picture mode and processing settings. If the image gets worse, reverse the last change and compare again.",
+    "This sequence separates the signal path into understandable parts. It also prevents a common trap: raising brightness to compensate for a display mode that is processing the image incorrectly, then changing the game’s tone mapping to compensate for the brightness adjustment. A known starting point is more useful than a collection of unexplained slider positions.",
+    "## SDR remains a legitimate choice",
+    "HDR does not have to stay enabled for every task or every game. RTINGS recommends disabling Windows HDR for non-HDR content such as ordinary desktop use and web browsing, and notes that Windows offers **Windows key + Alt + B** as a shortcut for switching HDR. That makes it easy to compare a game’s SDR presentation with its HDR result rather than assuming the latter must be superior. (RTINGS, “What Is HDR On A Monitor?”)",
+    "If a particular game’s SDR image looks more coherent on your display, use SDR. Calibration is a way to improve compatibility between software and hardware, not a rule that every title must be played with HDR enabled. The best result is the one that preserves the game’s intended visual information on your actual screen—and that you can return to when the next settings experiment goes sideways."
+  ],
+  "date": "2026-12-31",
+  "image": "assets/covers/the-hdr-relay-how-to-find-the-weak-link-in-your-pc-gami-20261231.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Calibrate your HDR display using the Windows HDR Calibration app",
+      "url": "https://support.microsoft.com/en-gb/windows/hardware/display-graphics/calibrate-your-hdr-display-using-the-windows-hdr-calibration-app?pubDate=20260515"
+    },
+    {
+      "title": "What Is HDR On A Monitor? Understanding And Configuring HDR With Your Monitor",
+      "url": "https://www.rtings.com/monitor/learn/what-is-hdr"
+    },
+    {
+      "title": "Use Auto HDR for better gaming in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/use-auto-hdr-for-better-gaming-in-windows"
+    },
+    {
+      "title": "Use DirectX with Advanced Color on high/standard dynamic range displays",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3darticles/high-dynamic-range"
+    },
+    {
+      "title": "Optimizations for windowed games in Windows 11",
+      "url": "https://support.microsoft.com/en-au/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11"
+    }
+  ],
+  "generatedAt": "2026-12-31T08:05:37.519Z"
+}

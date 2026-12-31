@@ -1,0 +1,53 @@
+{
+  "id": "player-twos-settings-shouldnt-be-player-ones-problem-20261231",
+  "category": "CONSOLE & CO-OP",
+  "title": "Player Two’s Settings Shouldn’t Be Player One’s Problem",
+  "dek": "A couch co-op game can offer accessible options and still leave one partner stuck with the other’s preferences. Here’s how to tell which settings belong to each player—and what to check before starting.",
+  "body": [
+    "December 31, 2026 | CONSOLE & CO-OP",
+    "## The practical question behind the settings menu",
+    "A second controller connects. The game begins. Then one player wants a slower camera, different button mapping, or less visual movement, while the other is comfortable with the defaults. Can both people set up their own controls, or does changing the menu alter the experience for everyone?",
+    "That is a small question with a large effect on a shared session. A game may offer a long list of accessibility options but still make the pair negotiate over one setting. Conversely, a modest menu can be thoughtfully built if each player can tune the controls they use. The useful distinction is not simply whether a game has settings. It is whether those settings are individual, shared, or restricted to the first player.",
+    "Official documentation offers concrete examples. EA’s *Split Fiction* accessibility guide describes multiple options that are adjustable for each player separately. Official *Halo: Campaign Evolved* support, meanwhile, says Player Two can access a limited settings menu and adjust controls and accessibility settings, while some options remain unavailable. Together, they show why “Player Two can open settings” and “every setting is individual” are not interchangeable claims.",
+    "## Three kinds of settings, three different answers",
+    "It helps to sort settings into three practical groups. First are explicitly per-player choices: each person can set a value for their own character or controller. Second are shared choices: changing one value affects the session or both players. Third are restricted choices: a player may see a menu but cannot change certain settings. A game’s options can include all three.",
+    "In *Split Fiction*, EA says camera sensitivity and aiming-camera sensitivity can be adjusted separately for each player. Camera assistance can rotate automatically for each player individually, and control remapping is available per player. The guide also says the persistent focus dot can be enabled for one or both players. Those details answer a concrete question that a generic “accessibility options included” label cannot: some useful adjustments can differ between partners.",
+    "But not every option in that guide is described as individual. EA says camera shake can be disabled, without specifying that the setting can be chosen separately by each player. Its documentation lists separate volume sliders for sound, music, and dialogue, but does not say those sliders can be set independently by player. The careful reading is important: per-player camera sensitivity is verified; per-player ownership of every setting is not.",
+    "## A second player may have access, not full authority",
+    "The official *Halo: Campaign Evolved* support page gives a different but equally helpful example. It says Player Two can press the controller’s menu button to reach a limited set of settings and can adjust controls, accessibility settings, and more. It also spells out an exception: certain settings, including Graphics Mode, are not available to Player Two.",
+    "That is more meaningful than assuming that the person who joined second is either powerless or has identical control over every option. The support page identifies an actual division: Player Two has some authority, but not all. For a pair deciding whether to start a campaign, that can be the difference between “we can both make necessary adjustments” and “one person will have to accept the host’s setup.”",
+    "The larger lesson is to look for verbs and qualifiers in a game’s documentation. “Can adjust” establishes access to some controls; “for each player separately” establishes individual settings; “limited” signals boundaries. If the documentation names a feature but not who controls it, treat that as an unanswered question—not proof that the choice is shared or personal.",
+    "## Why individual controls matter in a shared game",
+    "Partners do not necessarily hold a controller the same way, read the same size of text, or prefer the same camera speed. One may want inverted camera controls; another may not. One may need a remapped button or reduced repeated inputs; the other may prefer the standard layout. If these differences can be accommodated individually, each player can make the game fit their needs without making their partner relearn theirs.",
+    "This is not only an accessibility concern in the narrow sense. Preferences and comfort vary between people, including players who do not identify as needing a specific accommodation. In co-op, a shared settings choice can become a negotiation: lower camera speed for one person may feel sluggish to another, while a control remap made for one controller can create confusion if it changes the other player’s layout too. Individual configuration lets the game preserve a common challenge while allowing distinct ways to interact with it.",
+    "Audio makes the distinction especially easy to miss. Microsoft’s Xbox Accessibility Guideline 105 recommends separate volume controls for audio categories such as music, effects, dialogue, narration, and voice chat, so players can prioritize important sounds. That is developer guidance, not a promise that every game implements the options, nor evidence that a volume slider is player-specific. A title may let the whole session reduce music relative to dialogue without giving each couch player a separate mix.",
+    "## How to check before the opening cutscene",
+    "Start with the game’s official accessibility page, manual, or support documentation. Search within it for phrases such as “per player,” “each player,” “Player Two,” “individual,” and “limited settings.” Look for specifics: remapping for every player, separate camera sensitivity, the ability to turn an effect on for one side, or an explicit restriction on what the second player can change.",
+    "Then separate the information into three questions: which options exist, which are independently configurable, and who can reach them during play? A feature list answers only the first. The *Split Fiction* guide is useful because it names settings and says when they apply separately; the *Halo: Campaign Evolved* support page is useful because it describes Player Two’s access and names an exception. Neither example should be generalized to other games.",
+    "If a setting is important and the documentation is silent, ask the publisher or consult a reliable, current game-specific guide before buying or planning a session. When the game is already available to you, the menu itself can clarify the division: check whether each controller can open its own options, whether changing a value alters both players, and whether the second player encounters a restricted menu. That is a practical check, not a substitute for documentation about settings that may affect health or comfort.",
+    "## What the labels cannot tell you",
+    "A broad accessibility tag, a long feature list, or a second-player settings button does not automatically explain whether options are individual. Microsoft’s accessibility guidance emphasizes that clear information helps players assess a game before playing, and its audio guideline describes the value of independent audio categories. Those are useful principles, but guidance is not a universal guarantee that a given local co-op game has adopted every recommendation.",
+    "Nor does an individual setting mean every relevant obstacle has been addressed. A personal control layout cannot make tiny text larger on one half of a shared screen unless the game offers the right display option. A player-specific camera speed does not establish that camera shake is independently adjustable. A separate sound mix would not, on its own, resolve every communication or captioning need. Check the exact feature that matters to the people playing.",
+    "## A better definition of co-op readiness",
+    "For a pair choosing a console co-op game, the useful question is not simply, “Does it have accessibility settings?” Ask instead: “Can each of us change the controls and comfort options we need, and what remains shared?” The answer may be yes, partly, or not at all; each is more informative than a vague promise of flexibility.",
+    "The best documentation makes those boundaries legible before the session begins. It names per-player options, says when a setting is shared, and tells Player Two what they can or cannot change. That kind of clarity turns setup from a negotiation into a quick check—and lets two people enter the same game without requiring them to play, see, or feel it in precisely the same way."
+  ],
+  "date": "2026-12-31",
+  "image": "assets/covers/player-twos-settings-shouldnt-be-player-ones-problem-20261231.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Split Fiction Accessibility Resources — EA",
+      "url": "https://www.ea.com/ro/games/split-fiction/split-fiction/accessibility"
+    },
+    {
+      "title": "Co-op in Halo: Campaign Evolved — Halo Support",
+      "url": "https://support.halowaypoint.com/hc/en-us/articles/50818310869268-Co-op-in-Halo-Campaign-Evolved"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 105 — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/105"
+    }
+  ],
+  "generatedAt": "2026-12-31T13:41:46.256Z"
+}
