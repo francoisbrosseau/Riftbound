@@ -98,3 +98,42 @@ test('research retries only an exhausted output limit, once, and never drafts fr
   }finally{fs.rmSync(dir,{recursive:true,force:true})}
  }
 });
+
+test('short chronicle restarts from verified research; respects source and retry limits',()=>{
+ for(const scenario of ['recover','too-short','wrong-source']){
+  const dir=fixture();
+  try{
+   const mock=path.join(dir,'short-draft.mjs');
+   fs.writeFileSync(mock,`import fs from 'node:fs';
+    let drafts=0;
+    globalThis.fetch=async(url,{body})=>{
+     const req=JSON.parse(body);
+     const ok=data=>({ok:true,json:async()=>({status:'completed',...data})});
+     const sources=[{title:'One',url:'https://example.com/1'},{title:'Two',url:'https://example.com/2'}];
+     if(req.tools)return ok({id:'verified',output:[{type:'web_search_call',action:{sources}}]});
+     if(!url.endsWith('/responses'))throw Error('COVER_STAGE_REACHED');
+     fs.appendFileSync('attempts',req.previous_response_id+'\\n');
+     if(req.max_output_tokens!==11000||!req.input.includes(sources[1].url))throw Error('Draft constraints lost');
+     const short=drafts++===0||process.env.CASE==='too-short';
+     const paragraph=Array(85).fill('test').join(' ');
+     const a={title:'Chapter 002 — The Adeptus Astartes',dek:'Test',visualBrief:'Test',sources,
+      body:short?[Array(262).fill('short').join(' ')]:Array.from({length:10},(_,i)=>['## Section '+i,paragraph,paragraph,paragraph]).flat()};
+     if(process.env.CASE==='wrong-source'&&!short)a.sources[1].url='https://example.com/not-researched';
+     return ok({id:'draft-'+drafts,output:[{content:[{type:'output_text',text:JSON.stringify(a)}]}]});
+    };`);
+   const r=spawnSync(process.execPath,['--import',mock,publisher],{cwd:dir,
+    env:{...process.env,OPENAI_API_KEY:'test-only',CASE:scenario},encoding:'utf8'});
+   const attempts=fs.readFileSync(path.join(dir,'attempts'),'utf8').trim().split('\n');
+   assert.match(r.stdout,/Body length was 262/);
+   assert.deepEqual(attempts.slice(0,2),['verified','verified']);
+   assert.equal(attempts.length,scenario==='recover'?2:3);
+   if(scenario==='recover')assert.match(r.stderr,/COVER_STAGE_REACHED/);
+   else {
+    assert.match(r.stderr,/failed bounded editorial validation/);
+    if(scenario==='wrong-source')assert.match(r.stderr,/Unretrieved URL/);
+    else assert.equal(attempts[2],'verified');
+   }
+   assert.equal(fs.readdirSync(path.join(dir,'content/editions')).length,0);
+  }finally{fs.rmSync(dir,{recursive:true,force:true})}
+ }
+});

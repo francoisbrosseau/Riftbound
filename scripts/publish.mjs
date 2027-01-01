@@ -64,8 +64,15 @@ async function call(prompt,label){
   if(a.sources.length<2)issues.push('At least two verified sources required.');
   for(const source of a.sources){try{if(!allowed.has(normalize(source.url)))issues.push('Unretrieved URL: '+source.url)}catch{issues.push('Invalid source URL')}}
   if(!issues.length)return a;
-  draftContext=reply.id||research.id;
-  feedback='Revise the previous complete article, preserving verified claims and source URLs. EXPAND rather than summarize: add concrete explanatory paragraphs and examples to the existing sections. Return the entire replacement JSON. Correct these validation failures: '+issues.join(' ');
+  // A summary is not a complete chapter. Start again from verified research,
+  // not the rejected summary, without another search or extra draft attempts.
+  if(lore && words<2000){
+   draftContext=research.id;
+   feedback='The research brief length limit does not apply to writing. Draft the full chapter from scratch. Return 40 body entries: ten groups of one "## " heading then three separate 80–90 word paragraphs. Aim for 2400–2700 words of prose. Use only the verified sources. Correct these validation failures: '+issues.join(' ');
+  }else{
+   draftContext=reply.id||research.id;
+   feedback='Revise the previous complete article, preserving verified claims and source URLs. EXPAND rather than summarize: add concrete explanatory paragraphs and examples to the existing sections. Return the entire replacement JSON. Correct these validation failures: '+issues.join(' ');
+  }
   console.log(label+' candidate rejected; '+feedback);
  }
  fail(label+' failed bounded editorial validation: '+feedback);
