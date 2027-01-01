@@ -1,0 +1,61 @@
+{
+  "id": "which-gpu-is-your-game-actually-using-a-practical-guide-20270101",
+  "category": "PC & TECH",
+  "title": "Which GPU Is Your Game Actually Using? A Practical Guide to Hybrid Graphics",
+  "dek": "PC & TECH | January 1, 2027. Windows may choose a game’s graphics processor, while the display connection adds another wrinkle. Here’s how to check the setting and troubleshoot it without chasing a misleading symptom.",
+  "body": [
+    "## The two-GPU puzzle",
+    "A gaming laptop with integrated and discrete graphics has two processors that can handle graphics work, but the arrangement is not always as simple as “the game runs on one chip and the screen is connected to the other.” Integrated graphics commonly prioritize efficiency; a discrete GPU is designed for demanding rendering. On hybrid systems, the discrete GPU can render a game while the integrated processor handles the display output. NVIDIA describes this arrangement in its Optimus documentation: the discrete GPU can do the rendering, with the integrated GPU passing the finished image to the screen.",
+    "That distinction matters when troubleshooting. A laptop display being associated with the integrated GPU does not, by itself, prove a game is being rendered there. Nor does a preference set to “High performance” promise a particular frame rate: it is a request about which processor should handle the app, not a performance guarantee. The useful question is not simply “Which GPU is my screen using?” but “What graphics preference does Windows have for this game, and does the machine’s display wiring affect what I’m observing?”",
+    "## Start with Windows’ per-app preference",
+    "On Windows 11, open Settings, go to System, Display, then Graphics. Find the game under the app list, select it, and open its options. On a computer with more than one GPU, Microsoft documents three choices: “Let Windows decide,” “Power saving,” and “High performance.” The names describe the intended choice, not a promise that every game will behave identically on every laptop. A system with only one graphics processor cannot make the same kind of choice.",
+    "For a game that appears to be using integrated graphics, select “High performance,” save the change, and fully restart the game. Microsoft’s instructions call for restarting the app after changing its graphics settings. Merely returning to the game’s menu may not be enough if the game process remains open in the background; close the game and confirm it has exited before trying again.",
+    "Be precise about which app entry you change. A store client, launcher, updater, and game can be separate applications. Changing the launcher’s preference does not necessarily change the game’s own preference once the game starts as a separate process. Select the actual game entry when it is available, rather than assuming a setting for the storefront covers every program it launches.",
+    "## Why the old control-panel fix may not stick",
+    "A common troubleshooting detour is to open NVIDIA Control Panel and choose a preferred processor for the game. NVIDIA’s own documentation explains why this may not settle the matter: beginning with Windows 10 version 20H1, Windows assigns the graphics processor for applications and overrides the NVIDIA Control Panel’s preferred-processor setting for an app when Windows already has a preference. NVIDIA points users to Windows Graphics Settings to change that choice.",
+    "That does not make the vendor control panel useless. NVIDIA says its application-level processor preference can still apply when the operating system has not set a preference for that app. But it does mean that, on supported Windows systems, the first place to inspect is Windows’ per-app graphics option—not an old tutorial’s global setting or an instruction to right-click a desktop shortcut and choose a GPU.",
+    "Avoid changing every app to the high-performance processor as a first response. The point of hybrid graphics is to balance performance and power use. A global preference can affect applications that do not need the discrete GPU, and NVIDIA’s documentation describes integrated graphics as the lower-power choice in its hybrid setup. Set the preference for the game you are troubleshooting, then leave other applications alone unless there is a reason to change them.",
+    "## Check the game, not just the display",
+    "A laptop can render with the discrete GPU while the integrated GPU remains responsible for sending the image to its built-in panel. NVIDIA’s Optimus explanation makes this division explicit: the discrete processor can do the rendering, while the integrated processor handles the final display output. Seeing the integrated GPU involved in the screen path is therefore not enough to conclude that the game’s 3D work is happening on it.",
+    "A more useful check is to see whether the discrete GPU becomes active while the game is running. NVIDIA documents a GPU Activity icon for compatible systems: users can enable it from the NVIDIA Control Panel’s Desktop menu, and the company’s hybrid-graphics help describes using it to see programs or displays using the NVIDIA GPU. Treat this as one clue, not a universal diagnostic; it is specific to applicable NVIDIA systems and does not establish that a game is rendering as quickly as it should.",
+    "Windows Task Manager can also show GPU activity, but activity alone is not a verdict. A graph moving on a GPU may reflect work other than the game’s main 3D rendering. Compare what you observe while the game is closed and while it is running, and, where available, check the process or GPU-engine information rather than relying on a single whole-system percentage. If the discrete GPU remains idle during gameplay, revisit the per-app preference and confirm the game was fully restarted.",
+    "## When the cable changes the answer",
+    "The physical display connection can complicate the diagnosis. NVIDIA says programs and videos launched on an external display driven by the NVIDIA GPU will use that GPU regardless of the preferred-processor selection. In other words, a setting and a port can point toward different explanations: the chosen app preference governs one part of the decision, while the laptop’s display arrangement can determine which processor drives a particular external screen.",
+    "If the issue appears only on a monitor, compare the game on the laptop’s built-in panel and on the external display, using the same Windows graphics preference and restarting the game between tests. A change in behavior is evidence that the screen path may matter; it is not proof that the cable itself is defective or that every port on the laptop is wired the same way. Laptop makers can route ports differently, so check the computer maker’s documentation before assuming that a particular connector is attached to a particular GPU.",
+    "This is also why “plug into the discrete GPU” is not a universal laptop remedy. On a desktop, the graphics-card ports are often obvious; on a notebook, external connectors and internal panels can follow different paths. NVIDIA’s documentation supports the narrower point: a display connected to a port driven by its GPU will use that GPU. It does not provide a port map for every laptop model.",
+    "## A calm troubleshooting sequence",
+    "First, make sure the game is actually running and not sitting at a launcher screen. Then open Windows Graphics Settings and inspect the entry for the game itself. If the preference is “Power saving” or “Let Windows decide” and you want to test the discrete processor, switch that game to “High performance,” save, close the entire game process, and launch it again.",
+    "Second, observe GPU activity during play. On applicable NVIDIA laptops, the GPU Activity icon can help show whether programs or displays are using the NVIDIA processor. If available, compare that clue with Windows’ per-process or GPU-engine information. Do not treat the integrated GPU’s display activity as proof that it is doing the game’s rendering: hybrid systems can split those jobs.",
+    "Third, repeat the test on the built-in screen and an external monitor, if you have one. Note which port is being used and consult the laptop maker’s specifications for its routing. A port connected to the discrete GPU may make that GPU active regardless of the app preference, according to NVIDIA. If results differ across screens, the display path is a plausible factor to investigate.",
+    "Finally, undo needless global overrides. Restore other apps to Windows’ default or power-saving choices if you changed them during troubleshooting. If the game still does not use the expected GPU, verify both adapters are enabled and that the machine’s drivers are installed; AMD’s switchable-graphics guidance notes that missing drivers for either GPU can prevent switchable graphics from functioning. For mixed-vendor laptops, the manufacturer’s supported drivers and instructions are the safest starting point.",
+    "## What the setting can—and cannot—solve",
+    "A high-performance preference is a diagnostic lever, not a magic speed switch. If the discrete GPU is already rendering the game, selecting it again will not necessarily improve performance. If the game is limited by another component, its settings, or its own behavior, changing the GPU preference may make little difference. And on a hybrid laptop, the discrete GPU can be active even while the integrated processor remains involved in displaying the image.",
+    "The durable rule is simple: check Windows’ per-game choice first, restart the actual game, and verify GPU activity without confusing rendering with display output. Then account for the monitor port if the results change across screens. That sequence replaces a blanket “force the GPU” tweak with a testable diagnosis—and preserves the battery-saving role of integrated graphics for the work that does not need a discrete processor."
+  ],
+  "date": "2027-01-01",
+  "image": "assets/covers/which-gpu-is-your-game-actually-using-a-practical-guide-20270101.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Optimizations for windowed games in Windows 11",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11"
+    },
+    {
+      "title": "Setting the Preferred Graphics Processor",
+      "url": "https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/3D%20Settings/Setting_the_Preferred_Graphics_Processor.htm"
+    },
+    {
+      "title": "Using NVIDIA's Power-Saving GPU Technology",
+      "url": "https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nvcpl/Using_Optimus_Hybrid.htm"
+    },
+    {
+      "title": "Optimus Technology",
+      "url": "https://www.nvidia.com/en-us/geforce/technologies/optimus/technology/"
+    },
+    {
+      "title": "How to Configure Laptop Switchable Graphics",
+      "url": "https://www.amd.com/en/resources/support-articles/faqs/DH-017.html"
+    }
+  ],
+  "generatedAt": "2027-01-01T15:02:15.885Z"
+}

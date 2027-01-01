@@ -1,0 +1,51 @@
+{
+  "id": "downed-dead-gone-how-to-read-an-rpgs-revival-rules-20270101",
+  "category": "RPG",
+  "title": "Downed, Dead, Gone: How to Read an RPG’s Revival Rules",
+  "dek": "A fallen companion can be a combat emergency, a recoverable body, or a permanent story consequence. Baldur’s Gate 3 shows why knowing the difference matters before you spend a revival item—or reload.",
+  "body": [
+    "January 1, 2027 | RPG",
+    "## A fallen character is not a clear answer",
+    "A party member drops in a fight. Their portrait fades, the battle keeps moving, and the interface offers just enough information to make the next decision feel urgent. Should you spend a rare scroll now? Can the character wait until the fight is over? Did a fall into a pit change the rules? Or has the game made this loss permanent?",
+    "Those questions sound like one question—“Are they dead?”—but party RPGs can treat that word as several different states. The practical answer depends on what happened, what the game recognizes as a body, and whether the loss occurred in combat or in a story event. Baldur’s Gate 3 makes those distinctions legible through its mix of Dungeons & Dragons-inspired combat and its own recovery options. The useful habit is to classify the event before choosing a remedy.",
+    "## Zero hit points can be a threshold, not a verdict",
+    "The tabletop rules that inform Baldur’s Gate 3 offer a clear baseline. In the 2014 Dungeons & Dragons Basic Rules, a character reduced to zero hit points without being killed outright falls unconscious and begins making death saving throws. Three successes stabilize the character; three failures mean death. A sufficiently damaging blow can also kill outright under the rules’ massive-damage condition. Zero, then, is not automatically the same as dead: it begins a process with its own risks and possible interventions.",
+    "That distinction is useful even when a video game changes or streamlines the underlying rules. It teaches players to ask what state the game has actually assigned rather than treating every collapsed character as a corpse. A downed character may still be in danger, and the opportunity to help may be brief. A character who has crossed into a dead state may need a different tool. In Baldur’s Gate 3, Shacknews describes a companion as dying after taking another hit while down or failing three saving throws. The point is not to assume every RPG shares those exact thresholds; it is to look for the threshold the game does use.",
+    "## In Baldur’s Gate 3, revival has more than one route",
+    "For a dead ally in Baldur’s Gate 3, Shacknews identifies three familiar ways back: the Revivify spell, a Scroll of Revivify, or Withers at camp. The first two put a recovery option in the adventuring party’s hands; Withers offers a paid service, which the guide lists at 200 gold. That variety changes the immediate calculation. A scroll is a finite item to preserve or spend, while access to Withers turns recovery into a question of reaching camp and paying the fee.",
+    "The timing and position of a revival also matter. Shacknews notes that a scroll or spell requires the character to be within reach, which can put the rescuer in danger if enemies remain nearby. The revived ally cannot act on that turn, according to the guide, so returning someone to the field does not instantly restore the party’s full strength. The relevant practical question is therefore not just, “Can I bring them back?” It is, “Can I do it safely, with the resources I have, and will they be able to contribute before the next threat?”",
+    "## The place where the character fell changes the problem",
+    "A battlefield body and a character lost to a chasm may look like two versions of the same emergency. In Baldur’s Gate 3, Shacknews warns that the usual scroll route does not work for a character who falls into a chasm; the guide points players to Withers instead. The distinction is easy to miss if you think of revival as a universal effect rather than a set of rules attached to a particular kind of loss.",
+    "That makes the scene’s details useful evidence. Did the companion fall where you can target them? Did a hazard remove the body from the space? Is the game presenting a recoverable marker instead? A strange-looking remnant is not necessarily proof that the companion is gone forever, but neither should players assume that any revival item will solve the problem. Checking the event and the available target before committing a scarce resource is safer than repeatedly trying a spell against a character the game no longer treats as an ordinary battlefield casualty.",
+    "## Story deaths are a different category",
+    "The sharpest boundary is between defeat in a fight and a death created by a story event. Shacknews cautions that some story-based deaths can leave a character permanently dead, unlike the recoverable combat losses it describes. That is why the same revival plan cannot be applied to every companion. A spell that repairs the outcome of a tactical mistake may not reverse a narrative choice or a scripted consequence.",
+    "This distinction also matters for how players read stakes. Combat revival protects a party from a string of bad turns; a story consequence can make a choice, failure, or scene carry forward. Those are different jobs for a game system. Treating them as interchangeable risks frustration: a player may spend time searching for a recovery item when the event has already closed that route. Conversely, assuming every death is permanent can turn an ordinary combat setback into an unnecessary reload. First identify the category of loss; only then decide whether to spend, retreat, or accept the result.",
+    "## Even an ending can have its own exception",
+    "Larian’s official Patch 5 announcement records a specific endgame exception: Withers will resurrect companions who died before the final battle so they can join the ending cinematics. That is a useful example of a game handling character availability differently for a particular sequence. It does not mean every death is reversible at every point, nor does it replace the normal rules for revival during the adventure. It is a narrow, documented accommodation for the ending.",
+    "For players, this is a reminder to distinguish a general mechanic from a special-case rule. Patch notes can document how the developer has adjusted a specific moment without rewriting the broader system. For designers, the exception shows how a game can preserve the closing scene’s cast without making every preceding risk meaningless. That interpretation is about what the documented rule accomplishes; the announcement itself confirms the behavior, not the developer’s broader design intent.",
+    "## A quick check before you use a rare item",
+    "When a companion falls, start with the event: were they downed during ordinary combat, killed after being downed, removed by a hazard, or lost in a story scene? Next, check whether the game still gives you a valid target for a spell or scroll. Then consider the immediate danger: can someone reach the fallen ally without being exposed, and will the revived character be able to act soon enough to matter? If the normal tool fails because of where the character went down, check whether camp-based recovery remains available.",
+    "This small pause can prevent two opposite mistakes. You avoid burning a limited item on a state it cannot fix, and you avoid treating a recoverable setback as a permanent loss. In Baldur’s Gate 3, the sources point to a practical hierarchy: distinguish downed from dead, use combat revival when the body and conditions allow it, and consider Withers when a scroll is unsuitable or unavailable. A story death may be different again, while Larian’s ending-specific patch rule is its own exception.",
+    "## The useful lesson is the boundary",
+    "Revival systems are not merely safety nets. Their boundaries tell players what kind of problem they are facing. A death-saving process makes a fight’s danger unfold over turns; a scroll or spell makes rescue a tactical resource decision; a paid camp service offers another route after the immediate danger passes. A story death can mark a consequence that those recovery tools do not erase. Even a special endgame resurrection can be confined to one scene rather than treated as a universal promise.",
+    "So when a companion falls, do not ask only whether they are dead. Ask what the game means by dead here. Is the character down but still in the combat system? Are they dead but reachable by a revival effect? Did the environment change the recovery route? Or has the story made the loss permanent? That is the practical question behind the fallen portrait—and answering it first is often the difference between spending wisely, reloading unnecessarily, and recognizing a consequence the game intends to keep."
+  ],
+  "date": "2027-01-01",
+  "image": "assets/covers/downed-dead-gone-how-to-read-an-rpgs-revival-rules-20270101.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Dungeons & Dragons Basic Rules (2014): Combat",
+      "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/combat?msockid=14d4a6ba940263121fefb0c8957c62b3"
+    },
+    {
+      "title": "How to revive characters in Baldur’s Gate 3 — Shacknews",
+      "url": "https://www.shacknews.com/article/137920/how-to-revive-baldurs-gate-3"
+    },
+    {
+      "title": "Baldur’s Gate 3 Patch 5 — Larian Studios announcement",
+      "url": "https://store.steampowered.com/news/posts/?appids=1086940&enddate=1701773444&feed=steam_community_announcements"
+    }
+  ],
+  "generatedAt": "2027-01-01T15:03:56.377Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "invite-access-voice-a-parents-map-to-console-coop-setti-20270101",
+  "category": "CONSOLE & CO-OP",
+  "title": "Invite, Access, Voice: A Parent’s Map to Console Co-Op Settings",
+  "dek": "When a child can see a game invite but can’t join—or can play but can’t chat—the cause may be a different family-control setting. Here’s how to separate the gates on Xbox, PlayStation, and Nintendo Switch.",
+  "body": [
+    "CONSOLE & CO-OP | January 1, 2027",
+    "## Start by identifying which part failed",
+    "A co-op problem can look like one broken thing: the friend is ready, the game is open, and the child cannot join the session. But console family settings often divide play into different permissions. A child may be allowed to launch a game but not use online multiplayer; may be able to play online but not communicate with other players; or may be unable to receive a particular invitation. Those are different problems, and changing the wrong control can loosen more restrictions than necessary.",
+    "The useful first question is not simply “Is multiplayer allowed?” Ask what the child can and cannot do. Can they launch the game? Can they join any online session, or only one friend’s? Does the game session work while voice or text chat does not? Is the friend on another platform? Each answer points toward a different gate. The platform’s family controls are one part of the picture; individual games and services can have their own options too, so a console setting is not a universal explanation for every failed join.",
+    "This distinction matters for safety as much as troubleshooting. A parent trying to enable one invited co-op session should not have to turn on every communication feature or remove an age restriction. Treat access to the game, permission for multiplayer, the route by which an invitation arrives, and voice or text communication as separate checks.",
+    "## Xbox: multiplayer and cross-network play are distinct checks",
+    "Xbox’s Family Settings app lists multiplayer settings and cross-network play separately from communication settings. Its documentation says parents can manage a child’s multiplayer and cross-network options, along with communication, clubs, and other controls. Xbox also says only a parent using the family-group feature can change privacy and online settings for a child account.",
+    "That gives a parent a practical order of operations. First, confirm that the child account is in the family group and that the person making the change has parent-level access. Then inspect the multiplayer control. If the co-op partner is on a different network, check the cross-network option as well. Don’t assume that allowing multiplayer automatically permits cross-network play: Xbox presents them as separate settings.",
+    "If the child can enter a game’s online mode but cannot communicate with the other player, look at communication settings rather than treating the problem as failed multiplayer access. Conversely, enabling voice chat will not by itself resolve a restriction on joining multiplayer. Change only the permission that matches the observed failure, then test again.",
+    "A useful diagnostic is to compare like with like: try an allowed online session with a same-network friend, then determine whether the restriction appears only when the friend is on another platform. This is a way to isolate the cross-network layer, not a guarantee that every game handles invitations identically. The Xbox guide lists the setting categories; the specific game’s own instructions still matter.",
+    "## PlayStation: game access, communication, and invitations",
+    "PlayStation’s Family app groups controls into areas that can otherwise be easy to conflate. Parents can manage a child’s access to games and apps, online communication, and privacy settings. Within privacy, PlayStation identifies controls for interaction through parties, games, and messages, as well as whether the child can receive crossplay invitations.",
+    "For a blocked game, check Games and Apps first. PlayStation says that when a child tries to play a restricted game on PS5, the console can show a block screen and let the child request an exception. The family manager can allow or deny that request. That is different from a game that launches normally but fails when the child tries to join an online session.",
+    "For a communication failure, check Online Communication. PlayStation says parents can restrict communication and user-generated content, and can manage requests and games with communication allowed. A child who cannot voice-chat or message may therefore still have a separate multiplayer-access question to resolve. Don’t lift communication limits simply because the co-op session itself is the goal.",
+    "Invitations deserve their own check. PlayStation’s Family app documentation lists an option to allow a child to receive crossplay invitations. If the missing invite comes from someone on another platform, inspect that setting alongside the relevant interaction and communication controls. Receiving an invitation, accepting it, entering the game session, and chatting are not interchangeable permissions.",
+    "PlayStation also notes that if parental controls are changed while a child is playing a game, the child should sign out and back in for the changes to take effect. That makes a clean re-entry a reasonable step after an adjustment, rather than repeatedly changing settings when the game may still be using the earlier state.",
+    "## Nintendo Switch: don’t mistake GameChat for online play",
+    "Nintendo’s parental-controls guidance separates restrictions such as software by age rating and communicating with others. On Switch 2, GameChat adds a more specific layer: Nintendo says children under 16 and supervised users need the Parental Controls app linked to the console and additional controls set up to use GameChat.",
+    "Nintendo’s GameChat guidance says children under 16 who are allowed to use the feature, and older users with supervised accounts, can use GameChat only with friends approved by a parent or guardian through the app. Parents can manage which friends a child can chat with and control some video-chat options. These details are important when the symptom is “we’re in the game, but can’t talk,” or when a child cannot use GameChat with a particular friend.",
+    "They do not establish that GameChat approval is the same as permission to join every online co-op game. Nintendo lists software restrictions and communication restrictions separately, so diagnose the failure accordingly: if the game itself is blocked, inspect software access; if the game works but conversation does not, inspect communication or GameChat controls. Don’t treat a GameChat contact approval as a universal multiplayer switch.",
+    "As on the other consoles, the scope of a control matters. Nintendo’s parental-control overview describes restrictions for features and software, while the GameChat guide explains its own friend-approval process. Read the wording on the console or app and match it to the child’s actual symptom before changing anything.",
+    "## A calm, narrow troubleshooting sequence",
+    "Before opening menus, write down the failure in plain terms: “The game is blocked,” “the session will not join,” “only cross-platform invites fail,” or “play works but voice chat does not.” Then check the relevant account. A family setting applies to a managed child account, so confirm that the child is signed into the expected profile and that the adult changing settings has the required family role.",
+    "Next, move from broad access to narrower permissions. Check the game’s age or software restriction if it will not launch. Check multiplayer access if online sessions cannot be joined. Check cross-network or crossplay invitation controls when the problem involves a player on another platform. Check communication only when chat, messaging, or a platform-specific social feature is the part that fails. Re-enter the game—or sign out and back in where the platform recommends it—before concluding the change did not work.",
+    "Make one change at a time. If several controls are altered together, it becomes difficult to learn which one mattered, and the result may be broader access than the family intended. If the platform’s setting appears correct but the problem persists, consult the game’s official support information for any game-specific account, multiplayer, or invitation requirements rather than assuming the console control is the sole cause.",
+    "## The goal is not maximum access",
+    "A family setting is not merely a wall to remove; it is a set of separate choices. A parent may want a child to join a trusted co-op partner while limiting open communication, or may allow online play while requiring approval for cross-network contact. Xbox’s separate multiplayer, cross-network, and communication categories, PlayStation’s distinction among game access, communication, and crossplay invitations, and Nintendo’s split between software controls and GameChat rules all make the same practical point: one broad “allow” is rarely the only possible answer.",
+    "Troubleshooting gets easier when the question gets smaller. Identify whether the obstacle is launching the game, entering multiplayer, receiving or accepting an invitation, or speaking to the other player. Match that obstacle to the specific family control, make the narrowest appropriate adjustment, and test again. That approach protects the boundaries parents set while giving co-op night a better chance of starting on time."
+  ],
+  "date": "2027-01-01",
+  "image": "assets/covers/invite-access-voice-a-parents-map-to-console-coop-setti-20270101.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Xbox Family Settings App",
+      "url": "https://www.xbox.com/en-US/apps/family-settings-app"
+    },
+    {
+      "title": "How to manage your family on PlayStation Family app",
+      "url": "https://www.playstation.com/en-us/support/account/ps-family-app/"
+    },
+    {
+      "title": "How to set parental controls on PlayStation consoles",
+      "url": "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/?country-selector=true"
+    },
+    {
+      "title": "Parental Controls on Nintendo Switch 2 and Nintendo Switch Overview/FAQ",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22508/kw/parental%20controls"
+    },
+    {
+      "title": "Guide for Parents/Guardians: Managing your Child's GameChat Experience with Parental Controls",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68384/p/856/c/183"
+    },
+    {
+      "title": "GameChat Guide and FAQ",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68390/p/1095/c/183"
+    }
+  ],
+  "generatedAt": "2027-01-01T15:04:35.202Z"
+}
