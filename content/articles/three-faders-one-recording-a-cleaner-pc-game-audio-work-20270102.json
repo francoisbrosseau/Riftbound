@@ -1,0 +1,53 @@
+{
+  "id": "three-faders-one-recording-a-cleaner-pc-game-audio-work-20270102",
+  "category": "PC & TECH",
+  "title": "Three Faders, One Recording: A Cleaner PC Game Audio Workflow",
+  "dek": "PC & TECH • January 2, 2027 — Separate game, chat, and microphone audio in OBS without turning your setup into a maze of virtual cables.",
+  "body": [
+    "## A recording problem, not a mixer problem",
+    "A PC recording can sound perfectly fine while you play and still be awkward to edit. The game is loud when a teammate speaks; the microphone catches a notification; a recording contains the whole desktop mix when you only wanted the game. Those problems often share a cause: several different sounds have been captured as one source, leaving no independent control afterward.",
+    "The useful question is not simply how to make the meters move. It is how to capture the game, voice chat, and microphone as distinct ingredients, then decide whether the finished file should play as one mix or keep those ingredients available for editing. OBS Studio’s official documentation describes per-application audio capture on supported Windows versions and separate recording tracks. That combination can provide a straightforward starting point, although it is not a guarantee that every app or game exposes audio in a way OBS can isolate.",
+    "## Know what you are separating",
+    "Think of a recording as having two layers. Sources are the signals OBS receives: for example, a game application, a voice-chat application, and a microphone. Tracks are the audio channels written into the recorded file. One source can be routed to more than one track, and a track can contain a mix of several sources. Those are related controls, but they solve different problems.",
+    "For an editable recording, the basic goal is to keep the game, chat, and mic on separate tracks. For a ready-to-watch file, you also need a track that contains the complete mix. Without that finished mix, a common video player may play only one of the isolated sources, or only one track at a time. OBS specifically warns that standard players generally do not combine the separate tracks for you.",
+    "There is a limit that no routing diagram can fix: if a game already combines its effects, music, and in-game voice chat into one output, capturing that game as an application gives you that combined signal. OBS cannot retrospectively turn a single mixed signal into clean independent voices. Separate in-game chat is possible only if the game or another capture path exposes it separately.",
+    "## Start with the simplest capture path",
+    "On Windows 10 version 2004 or later, and on Windows 11, OBS’s Application Audio Capture source can select an application to capture as its own source. OBS also documents an option to include audio with Window Capture or Game Capture, available in OBS Studio 30.1. These approaches aim to capture audio belonging to the chosen application rather than indiscriminately recording every sound sent to the desktop output.",
+    "For a simple setup, add the game as a Game Capture or Window Capture source and use its Capture Audio option, or add an Application Audio Capture source and select the game. Then add a separate application-audio source for the voice-chat program, if it is available to select. Give sources clear names—“Game,” “Chat,” and “Mic,” for instance—so the mixer and track assignment remain understandable when a scene is revisited.",
+    "Use one capture path for each app, not two paths that both record the same sound. If the game is captured through its own source while OBS also records global Desktop Audio, the game may appear twice in the mix. OBS cautions that using Application Audio Capture alongside global Desktop Audio can cause echo; its guide recommends disabling global Desktop Audio in Settings → Audio when using those application sources. The broader rule is to check which sources are active before trying to correct an apparent echo with more filters or lower faders.",
+    "## Add the microphone, then map the tracks",
+    "Add the microphone as its own audio input source, or select it as a global microphone device in OBS. Make sure it appears once in the audio mixer. OBS warns that adding an audio device directly to a scene can cause echo if the same device is also selected globally, so avoid maintaining both paths unless you know why you need them.",
+    "Next, open Advanced Audio Properties from the mixer and assign the sources to recording tracks. A useful layout is Track 1 as the complete listenable mix, with the game, chat, and mic all selected for it. Use Track 2 for game alone, Track 3 for chat alone, and Track 4 for microphone alone. Track numbers are a practical convention, not a special technical requirement; what matters is that the routing is deliberate and you remember which track holds which signal.",
+    "Then open Settings → Output, choose Advanced output mode if needed, and enable the tracks you intend to record. OBS’s guides explain that multiple sources can be assigned to tracks and that Advanced output offers multi-track recording. Confirm the recording format supports multiple tracks: OBS notes that not every container does. Its recording guidance recommends MKV as a safeguard against a recording being corrupted if the application or computer does not stop cleanly; OBS can remux a recording afterward when another workflow requires a different container. Check your editor’s import support before committing to a format.",
+    "## Keep the voice-chat boundary in mind",
+    "Application capture separates applications, not necessarily people. If a teammate speaks through a separate chat program, capturing that program independently can give you a chat track. If their voice comes through the game’s own audio output, it may be inseparable from the game’s other sound at the point OBS receives it. Similarly, a chat application’s notifications may share its captured audio with conversation. A separate track lets you adjust the application’s overall level; it does not identify and sort every sound inside it.",
+    "There can also be application-specific compatibility limits. OBS explicitly notes that some applications may be incompatible with Application Audio Capture because of how they output audio. Treat that as a troubleshooting clue, not a reason to assume your Windows sound device is broken. OBS lists assigning an application to a virtual audio cable through Windows Volume Mixer as a workaround for some cases. That is a fallback when native application capture fails—not a mandatory first step for every player.",
+    "If an app is silent or routed to the wrong device, Microsoft’s support instructions point to Settings → System → Sound → Volume mixer. There you can check the app’s volume and its selected output device. This is useful for restoring the intended listening route, but changing an app’s output device is not itself the same thing as creating separate OBS recording tracks. Keep the two jobs distinct: Windows controls where an app sends sound; OBS controls which captured sources go to which recording tracks.",
+    "## Make a short test before the real session",
+    "A few minutes of test recording can expose routing mistakes before they become a long session’s problem. Launch the game and chat application, then check the OBS mixer while each produces sound. Speak into the microphone and look for activity on its meter. If a source is missing, verify that OBS selected the right window or application and that Windows has not muted it or assigned an unexpected output device.",
+    "Record a short sample with the game, chat, and microphone active at different moments. Play it back in an editor or media player that lets you choose tracks. Confirm that Track 1 contains the complete mix, then solo or select the isolated tracks to check whether each contains only the intended source. A player showing just one of the tracks is not proof that the others failed to record; ordinary video players may not expose or combine multiple tracks. Inspect the file in software that supports multitrack audio.",
+    "Also listen for duplication, clipping, and a microphone that is too quiet beside game effects. Lowering an OBS source’s fader changes its level in the OBS mix; it does not repair a source that was captured twice or make a combined game signal separable. Fix the routing first, then set levels. Repeat the test after changing capture methods, devices, or track assignments.",
+    "## Choose the recording for the job",
+    "For a stream or a clip that will be uploaded without editing, a clean Track 1 mix is the priority. Isolated tracks can still help with later adjustments, but they add setup and verification work. For a recording intended for editing, the separate game, chat, and mic tracks are valuable because a late adjustment to voice level does not require turning down the game at the same time.",
+    "The reliable workflow is therefore modest: capture each application once, add the microphone once, avoid a duplicate desktop-audio source, map a complete mix and isolated tracks, then test the resulting file in the software that will actually play or edit it. Use Windows Volume Mixer to troubleshoot an app’s output route, and consider a virtual cable only when the native capture path does not work for that application.",
+    "This setup cannot extract audio that the game or chat app has already blended together, and compatibility varies by application. But when the apps expose separate outputs, a few clear OBS sources and intentional track assignments can replace a tangle of routing experiments with a recording you can both watch immediately and revise later."
+  ],
+  "date": "2027-01-02",
+  "image": "assets/covers/three-faders-one-recording-a-cleaner-pc-game-audio-work-20270102.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Application Audio Capture Guide",
+      "url": "https://obsproject.com/kb/application-audio-capture-guide"
+    },
+    {
+      "title": "Multiple Audio Track Recording Guide",
+      "url": "https://obsproject.com/kb/multiple-audio-track-recording-guide/"
+    },
+    {
+      "title": "Fix app audio not working while system sounds work in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-app-audio-not-working-while-system-sounds-work-in-windows"
+    }
+  ],
+  "generatedAt": "2027-01-02T08:08:47.288Z"
+}

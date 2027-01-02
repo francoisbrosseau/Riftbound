@@ -1,0 +1,53 @@
+{
+  "id": "the-clone-you-leave-behind-planning-eve-onlines-jumpclo-20270102",
+  "category": "MMORPG",
+  "title": "The Clone You Leave Behind: Planning EVE Online’s Jump-Clones Without Losing the Plot",
+  "dek": "A jump clone can put your capsuleer elsewhere in New Eden without moving your ships or cargo. Here’s how to plan the destination, cooldown and implants before you make the switch.",
+  "body": [
+    "January 2, 2027 | MMORPG",
+    "## A jump is a relocation, not a moving service",
+    "EVE Online’s jump clones solve a specific logistical problem: getting your character to a place where you’ve already arranged a body, without making the trip in a ship. That can be useful when one character divides time between distant activities, or when you want a clone with one set of implants for training and another for a risky outing. But the jump moves your character, not your hangar. Treat it as a change of operating location, not as a way to ferry ships, fittings or cargo.",
+    "There’s also a body left behind. When you jump to an inactive clone, the clone you were using becomes an inactive jump clone at your departure location. Implants belong to the clone they’re installed in, so a jump can leave valuable implants safely behind—or leave them somewhere you didn’t mean to strand them. CCP’s documentation says the character sheet’s Jump Clones tab displays locations, installed implants and when the next jump is available. Make that screen your itinerary, not just a button menu.",
+    "The practical question, then, isn’t simply “Where do I want to appear?” It’s “Which clone will be active there, what will remain behind, and when can I next relocate?” Answer those before clicking Jump, especially if your destination is tied to a fleet, a scheduled activity or a structure you don’t control.",
+    "## Build the route before you need it",
+    "A jump clone must first be installed at an eligible destination. CCP lists stations with medical facilities and structures fitted with a Standup Cloning Center as installation locations; a clone can also be placed aboard a ship with a Clone Vat Bay under the applicable conditions. In other words, a faraway destination is not automatically available just because you can see it on the map. You must arrange the clone there in advance, typically by physically visiting an eligible facility.",
+    "Make a small location plan. Put each clone’s purpose in its name—“Home,” “Fleet staging,” or “Training implants,” for example—and record the system or structure where it is stored. Names are labels, not safeguards: check the actual location and implant list in the Jump Clones tab before departure. A useful plan has a return option, too. If you jump to a staging point for an operation, decide where you intend to go afterward and whether the timer will permit that second move.",
+    "Fees belong in the plan as well. CCP says NPC stations charge 900,000 ISK for using jump clones, while Upwell structure owners can set their own fees. The price may be modest compared with the value of an implant set, but checking it prevents the surprise of treating a clone jump as a free, unlimited taxi. For a player structure, don’t assume another owner’s service terms match the last one you used.",
+    "## The timer is the real travel constraint",
+    "By default, a jump between clones starts a 24-hour cooldown before another jump. Training Infomorph Synchronizing reduces the restriction; EVE University’s guide describes the reduction as one hour per skill level, down to a 19-hour minimum at level V. The Jump Clones tab shows when another jump will be available, so use the displayed timer for the decision rather than relying on memory or estimating from a previous trip.",
+    "That timer is about your next clone jump, not the distance between the two places. A hop across a region and a much longer relocation both affect the schedule; a fast arrival does not mean you can immediately hop again to wherever the next plan takes you. Before leaving a convenient home base, compare the next-jump time with your actual calendar: a fleet forming later, a planned return, or a second activity on another character location can all be affected.",
+    "There is an important local exception. CCP says switching between clones inside the same Upwell structure avoids the jump timer when that structure has an installed, online Standup Cloning Center. EVE University also documents local swaps in the same NPC station. That makes a local swap useful for changing implant sets without relocating across New Eden. It does not turn a local swap into a second remote jump, and it does not eliminate the need to check which clone is active.",
+    "## Assign implants to jobs, not vague intentions",
+    "Think of each clone as a loadout for the character’s head. If one clone carries expensive implants suited to a particular activity and another is intended for a riskier outing, label the distinction clearly and verify it in the interface. CCP specifically notes that implants can be stored with jump clones, allowing a player to leave a costly set behind before taking on risk. The benefit depends on making the intended clone active before the activity begins—not merely having the right implants somewhere in the character sheet.",
+    "A simple naming scheme beats a complicated spreadsheet that nobody updates. Use a short role plus a location cue if necessary, then keep a separate note for anything that can change, such as structure access or an operation’s staging system. When you prepare to jump, check three things in order: the destination’s location, the destination clone’s implants, and the implants in the body you are leaving. The third check catches the easy-to-miss case where the desired clone is correct but the valuable set is currently installed in the active body.",
+    "Be careful around destructive controls. CCP says destroying a jump clone also destroys the implants located in it. Destroy is therefore not a housekeeping shortcut for a clone you might want later. If you are unsure which body contains a set, stop and inspect the list before removing anything. The cost of taking an extra moment is trivial beside accidentally deleting the very implants the clone plan was meant to protect.",
+    "## Treat player structures as a risk, not a guarantee",
+    "A clone in an Upwell structure comes with a dependency: the structure and its cloning service. CCP’s Upwell quick-facts page warns that jump clones and their implants are lost if the structure is destroyed or unanchored, or if its cloning service is removed. Its documentation also says an offline service can make services such as jump clones unavailable until brought back online. Those are different problems: temporary unavailability can interrupt a plan, while destruction, unanchoring or service removal can put the clone and implants at risk.",
+    "That doesn’t mean every player structure is a bad place for a clone. It means the convenience of a local, cooldown-free swap has a trade-off. Keep especially valuable implants in a location whose risk you understand, and don’t make a fragile structure the only home for a clone you depend on. If the owner, access rules or service status change, re-check your assumptions before the next operation. A clone’s presence in the list is not proof that it is currently usable.",
+    "For wormhole residents, be precise about what “local” means. EVE University notes that you cannot jump-clone into, out of or between wormhole systems; a clone stored in a structure there can be switched locally while you are in that same structure. That distinction matters: a local swap can serve a resident changing implant sets, but it is not an escape route or a substitute for finding a wormhole exit.",
+    "## A two-minute pre-jump routine",
+    "Before committing, use a repeatable check rather than improvising under a fleet timer. First, confirm that you are selecting the intended clone and that the listed destination is correct. Second, review the implants in both the active and destination clones. Third, check the next-jump time and compare it with the next place you expect to need your character. Fourth, verify the location’s service status and any fee, especially for a player-owned structure. Finally, make sure you are willing to leave the current body—and its implants—at the departure location.",
+    "After the jump, confirm the active clone and destination in the character sheet. Don’t assume that your ships, cargo or other assets followed you; this is character relocation, not asset relocation. If you meant to switch implants without traveling, check whether both clones are stored locally in the same eligible station or structure and use that local option where available. If you meant to move across New Eden, plan around the cooldown rather than treating a second jump as an on-demand return ticket.",
+    "## Make the clone plan serve the calendar",
+    "Jump clones work best when they answer a concrete scheduling need: a planned activity in another region, a stable staging location, or a deliberate separation between implant sets. They work poorly as an afterthought. The useful habit is to look one move beyond the jump: where will your character be, what will remain behind, and when will the next relocation be possible?",
+    "A short list of named clones, a timer check and a quick implant audit turn the mechanic from a menu gamble into a logistics choice. The game’s own interface provides the key information, while the official structure guidance makes clear that a convenient clone location can carry service and asset risks. No checklist removes the uncertainty of New Eden. It can, however, prevent a preventable mistake: arriving where you intended, with the wrong implants active, no timely way back, or a valuable clone left in a place you had not considered."
+  ],
+  "date": "2027-01-02",
+  "image": "assets/covers/the-clone-you-leave-behind-planning-eve-onlines-jumpclo-20270102.png",
+  "byline": "RIFTBOUND Editorial",
+  "sources": [
+    {
+      "title": "Jump Clones — EVE Online Support",
+      "url": "https://support.eveonline.com/hc/en-us/articles/203217202-Jump-Clones"
+    },
+    {
+      "title": "Upwell Structures – Quick Facts — EVE Online Support",
+      "url": "https://support.eveonline.com/hc/en-us/articles/209985225-Upwell-Structures-Quick-Facts"
+    },
+    {
+      "title": "Clones — EVE University Wiki",
+      "url": "https://wiki.eveuniversity.org/Clones"
+    }
+  ],
+  "generatedAt": "2027-01-02T08:09:35.064Z"
+}
